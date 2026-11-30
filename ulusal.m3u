@@ -138,9 +138,6 @@ https://tv.ensonhaber.com/tv100/tv100.m3u8
 #EXTINF:-1 tvg-id="UlkeTV.tr" tvg-name="Ülke TV" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ulketv.png" group-title="🇹🇷 HABER KANALLARI",Ülke TV HD
 https://livetv.radyotvonline.net/kanal7live/ulketv/chunklist.m3u8
 
-#EXTINF:-1 tvg-id="Cine1.tr" tvg-name="Cine 1" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cine1.png" group-title="🇹🇷 SİNEMA KANALLARI",Cine 1 HD
-https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
-
 #EXTINF:-1 tvg-id="FX.tr" tvg-name="FX" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/fx.png" group-title="🇹🇷 SİNEMA KANALLARI",FX HD
 https://saran-live.ercdn.net/fx/index.m3u8
 

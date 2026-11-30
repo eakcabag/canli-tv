@@ -15,10 +15,10 @@ https://raw.githubusercontent.com/sunarproje/yt/main/streams/hayvan.m3u8
 http://sharelink.anonimltc.workers.dev/g/83tfuz.m3u8
 #EXTINF:-1 tvg-name="NATGEO PPL" http-user-agent="MediaHubMX/2",NATGEO PPL
 https://romania.1stream.online/o4/national_geographic_hd_tr/mono.m3u8?token=68a7febf0db3ae7b299b10de0e0dbbb3bd42adfc
-#EXTINF:-1 tvg-name="NATGIO WLD" http-user-agent="Player (Linux; Android 17)",NATGIO WLD
-http://sharelink.anonimltc.workers.dev/g/cjcbsy.m3u8
-#EXTINF:-1 tvg-name="NATGIO WLD" http-user-agent="Player (Linux; Android 17)",NATGIO WLD
+#EXTINF:-1 tvg-name="NATGIO WLD" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",NATGIO WLD
 https://romania.1stream.online/o4/nat_geo_wild_hd_tr/mono.m3u8?token=68a7febf0db3ae7b299b10de0e0dbbb3bd42adfc
+#EXTINF:-1 tvg-name="NATGIO WLD" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",NATGIO WLD
+https://yeni.vavoo-6bb.workers.dev/?ID=1078355325.m3u8
 #EXTINF:-1 tvg-name="LOCA-24s" http-user-agent="googleusercontent",LOCA-24s
 https://cors.ixigo.es/https://tv.arectv29.sbs/live/sinemaaksiyon2.m3u8
 #EXTINF:-1 tvg-name="LOCA-24s" http-user-agent="googleusercontent",LOCA-24s
@@ -76,19 +76,19 @@ http://bossabit.sbs/play.html?b=1&_1=7d5ab03c6a5ff8ad7f.pages.dev&_2=f6e33e69e0f
 #EXTINF:-1 tvg-name="MAC SAATİ.VP" http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/30.0 Chrome/143.0.0.0 Mobile Safari/537.36",MAC SAATİ.VP
 https://raw.githubusercontent.com/zankyu1w0/xorak/refs/heads/main/yula/ceydub1.m3u8
 #EXTINF:-1 tvg-name="MAC-SAATİ VP" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",MAC-SAATİ VP
-https://css.d6e3ess6e065r5.help//beyin1/tracks-v1a1/mono.m3u8
+https://css.d6e3ess4e065k2.help//beyin1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="MAC-SAATİ VP" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",MAC-SAATİ VP
 https://raw.githubusercontent.com/icebu12/turbo-guacamole/refs/heads/main/streams3/bein-sports-1.m3u8
 #EXTINF:-1 tvg-name="MAC-SAATİ VP" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",MAC-SAATİ VP
 https://raw.githubusercontent.com/zankyu1w0/xorak/refs/heads/main/yula/ceydub1.m3u8
 #EXTINF:-1 tvg-name="MAC SAATİ VP" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",MAC SAATİ VP
+https://bc4livecdn1001.shop/601/index.m3u8?md5=s6LQ5BNBU7C5Q4pQ8golug&expires=1795952482
+#EXTINF:-1 tvg-name="MAC SAATİ VP" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",MAC SAATİ VP
 https://raw.githubusercontent.com/icebu12/turbo-guacamole/refs/heads/main/streams/stream_zirve.m3u8
 #EXTINF:-1 tvg-name="MAC SAATİ VP" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",MAC SAATİ VP
 https://raw.githubusercontent.com/kadirsener1/247/refs/heads/main/cdnlive/trbeinsports1.m3u8
-#EXTINF:-1 tvg-name="MAC SAATİ VP" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",MAC SAATİ VP
-https://t24durdencdn16.xyz/b1/mono.m3u8
 #EXTINF:-1 tvg-name="MAC SAATİ VP" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",MAC SAATİ VP
-https://andro.evrenesoglu245.click/checklist/batutest.m3u8
+https://andro.evrenesoglu243.click/checklist/batutest.m3u8
 #EXTINF:-1 tvg-name="MAC SAATİ VP" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",MAC SAATİ VP
 https://raw.githubusercontent.com/icebu12/turbo-guacamole/refs/heads/main/streams2/stream_androstreamlivebiraz1.m3u8
 #EXTINF:-1 tvg-name="MAC SAATİ VP" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",MAC SAATİ VP
@@ -96,21 +96,21 @@ https://raw.githubusercontent.com/icebu12/turbo-guacamole/refs/heads/main/stream
 #EXTINF:-1 tvg-name="BEİN SPOR 2" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",BEİN SPOR 2
 https://cdniptvpotok.com/player/ontvplayerjs.html?file=https://cdn2.freednsserc.xyz/assets/7.js?.m3u8
 #EXTINF:-1 tvg-name="BEİNSPORT3" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",BEİNSPORT3
-https://andro.evrenesoglu245.click/checklist/androstreamlivebs3.m3u8
+https://andro.evrenesoglu243.click/checklist/androstreamlivebs3.m3u8
 #EXTINF:-1 tvg-name="BEİNSPORT3" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",BEİNSPORT3
 https://carry-cors.ulam.tech/
 #EXTINF:-1 tvg-name="BEİNSPORT4" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",BEİNSPORT4
-https://andro.evrenesoglu245.click/checklist/androstreamlivebs4.m3u8
+https://andro.evrenesoglu243.click/checklist/androstreamlivebs4.m3u8
 #EXTINF:-1 tvg-name="BEİNMAX 1" http-user-agent="Mozilla/5.0 (Linux; Android 9; SM-G935F Build/PI; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.54 Mobile Safari/537.36 Vinebre",BEİNMAX 1
-https://andro.evrenesoglu245.click/checklist/androstreamlivebsm1.m3u8
+https://andro.evrenesoglu243.click/checklist/androstreamlivebsm1.m3u8
 #EXTINF:-1 tvg-name="BEİNMAX 2" http-user-agent="Mozilla/5.0 (Linux; Android 9; SM-G935F Build/PI; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.54 Mobile Safari/537.36 Vinebre",BEİNMAX 2
-https://andro.evrenesoglu245.click/checklist/androstreamlivebsm2.m3u8
+https://andro.evrenesoglu243.click/checklist/androstreamlivebsm2.m3u8
 #EXTINF:-1 tvg-name="BEİNMAX 2" http-user-agent="Mozilla/5.0 (Linux; Android 9; SM-G935F Build/PI; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.54 Mobile Safari/537.36 Vinebre",BEİNMAX 2
 https://cors.zonos.com/https://oh.mevzuhls24.cfd/yayinbm2.m3u8
 #EXTINF:-1 tvg-name="TİVİBU SPOR 1" http-user-agent="Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36",TİVİBU SPOR 1
-https://andro.evrenesoglu245.click/checklist/androstreamlivets1.m3u8
+https://andro.evrenesoglu243.click/checklist/androstreamlivets1.m3u8
 #EXTINF:-1 tvg-name="TİVİBU SPOR 2" http-user-agent="Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36",TİVİBU SPOR 2
-https://andro.evrenesoglu245.click/checklist/androstreamlivets2.m3u8
+https://andro.evrenesoglu243.click/checklist/androstreamlivets2.m3u8
 #EXTINF:-1 tvg-name="TİVİBU SPOR 2" http-user-agent="Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36",TİVİBU SPOR 2
 https://raw.githubusercontent.com/zankyu1w0/xorak/refs/heads/main/emu/androstreamlivets2.m3u8
 #EXTINF:-1 tvg-name="S SPORT" http-user-agent="Mozilla/5.0 (Linux; Android 13; SAMSUNG SM-G988B) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/19.0 Chrome/102.0.5005.125 Mobile Safari/537.36",S SPORT
@@ -142,13 +142,13 @@ https://t.ly/nwrpr
 #EXTINF:-1 tvg-name="CANLI MAC VP" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",CANLI MAC VP
 https://zbahistv67.com/
 #EXTINF:-1 tvg-name="BEİNSPORT2" http-user-agent="Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36",BEİNSPORT2
-https://andro.evrenesoglu245.click/checklist/androstreamlivebs2.m3u8
-#EXTINF:-1 tvg-name="BEİNSPORT2" http-user-agent="Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36",BEİNSPORT2
 https://cors.gameskite.com/
 #EXTINF:-1 tvg-name="BEİNSPORT2" http-user-agent="Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36",BEİNSPORT2
 https://cors.proxy.prometko.si/
 #EXTINF:-1 tvg-name="BEİNSPORT2" http-user-agent="Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36",BEİNSPORT2
 https://cors.selfpromote.ro/
+#EXTINF:-1 tvg-name="BEİNSPORT2" http-user-agent="Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36",BEİNSPORT2
+https://ladyboy.ardastream2.cfd//b2/index.m3u8
 #EXTINF:-1 tvg-name="FOX-Sports-1" http-user-agent="double_redirect",FOX-Sports-1
 https://ilovetoplay.xyz/
 #EXTINF:-1 tvg-name="FOX-Sports-1" http-user-agent="double_redirect",FOX-Sports-1
@@ -184,7 +184,7 @@ https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 #EXTINF:-1 tvg-name="Sky-Sports-2" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.190 Safari/537.36/",Sky-Sports-2
 https://iptv.prosto.tv/ch313/video.m3u8
 #EXTINF:-1 tvg-name="EURO SPOR 1" http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36",EURO SPOR 1
-https://andro.evrenesoglu245.click/checklist/androstreamlivees1.m3u8
+https://andro.evrenesoglu243.click/checklist/androstreamlivees1.m3u8
 #EXTINF:-1 tvg-name="EURO SPOR 1" http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36",EURO SPOR 1
 https://srvcc.eglencelazim.xyz/kaynakstreamradarco/35/strmrdr.m3u8
 #EXTINF:-1 tvg-name="EURO SPOR 2" http-user-agent="Mozilla/5.0 (Linux; Android 9; SM-G935F Build/PI; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.54 Mobile Safari/537.36 Vinebre",EURO SPOR 2
@@ -318,13 +318,13 @@ https://ddizimag.icu/platform/blutv
 #EXTINF:-1 tvg-name="BluTv Dizi VİP2" http-user-agent="Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586",BluTv Dizi VİP2
 https://dizipal102.cloud/
 #EXTINF:-1 tvg-name="S SPORT 1" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",S SPORT 1
-https://andro.evrenesoglu245.click/checklist/androstreamlivess1.m3u8
+https://andro.evrenesoglu243.click/checklist/androstreamlivess1.m3u8
 #EXTINF:-1 tvg-name="S SPORT 1" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",S SPORT 1
 https://andro.evrenesoglu57.click/checklist/androstreamlivess1.m3u8
 #EXTINF:-1 tvg-name="S SPORT 2" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",S SPORT 2
-https://andro.evrenesoglu245.click/checklist/androstreamlivess2.m3u8
+https://andro.evrenesoglu243.click/checklist/androstreamlivess2.m3u8
 #EXTINF:-1 tvg-name="SMART SPOR" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",SMART SPOR
-https://andro.evrenesoglu245.click/checklist/androstreamlivesm1.m3u8
+https://andro.evrenesoglu243.click/checklist/androstreamlivesm1.m3u8
 #EXTINF:-1 tvg-name="İndir",İndir
 https://www.shorturl.at/owBH4
 #EXTINF:-1 tvg-name="FIGHT BOX" http-user-agent="Mozilla/5.0 (Linux; Android 9; CLT-L09) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/10.2 Chrome/71.0.3578.99 Mobile Safari/537.36",FIGHT BOX
