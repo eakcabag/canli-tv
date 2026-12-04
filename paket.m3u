@@ -1,8 +1,5 @@
 #EXTM3U name="Canli TV - Tum Kaynaklar Tek Paket"
 
-#EXTINF:-1 tvg-id="TV360.tr" tvg-name="360 TV HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tv360.png" group-title="🇹🇷 ULUSAL KANALLAR",360 TV HD
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
-
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/atv.png" group-title="🇹🇷 ULUSAL KANALLAR",ATV HD
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 
@@ -60,9 +57,6 @@ https://tv-trtturk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTWorld.tr" tvg-name="TRT World HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtworld.png" group-title="🇹🇷 ULUSAL KANALLAR",TRT World HD
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 
-#EXTINF:-1 tvg-id="TV4.tr" tvg-name="TV4 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tv4.png" group-title="🇹🇷 ULUSAL KANALLAR",TV4 HD
-https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
-
 #EXTINF:-1 tvg-id="TV8.tr" tvg-name="TV8 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tv8.png" group-title="🇹🇷 ULUSAL KANALLAR",TV8 HD
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788
 
@@ -78,7 +72,7 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web
 
 #EXTINF:-1 tvg-id="atv-hd" tvg-name="ATV HD" group-title="🇹🇷 ULUSAL KANALLAR",ATV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36
-https://raw.githubusercontent.com/icebu12/turbo-guacamole/refs/heads/main/streams2/stream_androstreamliveatv.m3u8
+https://raw.githubusercontent.com/icebug13/turbo-guacamoled/refs/heads/main/streams2/stream_androstreamliveatv.m3u8
 
 #EXTINF:-1 tvg-id="star-tv-hd" tvg-name="Star TV HD" group-title="🇹🇷 ULUSAL KANALLAR",Star TV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36
@@ -297,31 +291,11 @@ http://mr4vl7nq2sh9tw5xp1zk3gj8b.medya.trt.com.tr/master_1080p.m3u8
 
 #EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC-SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC-SAATİ VP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/icebu12/turbo-guacamole/refs/heads/main/streams3/bein-sports-1.m3u8
+https://raw.githubusercontent.com/icebug13/turbo-guacamoled/refs/heads/main/streams3/bein-sports-1.m3u8
 
 #EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC SAATİ VP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
-https://raw.githubusercontent.com/icebu12/turbo-guacamole/refs/heads/main/streams2/stream_androstreamlivebs1.m3u8
-
-#EXTINF:-1 tvg-id="bei-nsport4" tvg-name="BEİNSPORT4" group-title="⚽ SPOR KANALLARI",BEİNSPORT4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
-https://andro.evrenesoglu243.click/checklist/androstreamlivebs4.m3u8
-
-#EXTINF:-1 tvg-id="bei-nmax-1" tvg-name="BEİNMAX 1" group-title="⚽ SPOR KANALLARI",BEİNMAX 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; SM-G935F Build/PI; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.54 Mobile Safari/537.36 Vinebre
-https://andro.evrenesoglu243.click/checklist/androstreamlivebsm1.m3u8
-
-#EXTINF:-1 tvg-id="ti-vi-bu-spor-1" tvg-name="TİVİBU SPOR 1" group-title="⚽ SPOR KANALLARI",TİVİBU SPOR 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36
-https://andro.evrenesoglu243.click/checklist/androstreamlivets1.m3u8
-
-#EXTINF:-1 tvg-id="s-sport-2" tvg-name="S SPORT 2" group-title="⚽ SPOR KANALLARI",S SPORT 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
-https://andro.evrenesoglu243.click/checklist/androstreamlivess2.m3u8
-
-#EXTINF:-1 tvg-id="smart-spor" tvg-name="SMART SPOR" group-title="⚽ SPOR KANALLARI",SMART SPOR
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
-https://andro.evrenesoglu243.click/checklist/androstreamlivesm1.m3u8
+https://raw.githubusercontent.com/icebug13/turbo-guacamoled/refs/heads/main/streams2/stream_androstreamlivebiraz1.m3u8
 
 #EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC-SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC-SAATİ VP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
@@ -329,23 +303,11 @@ https://css.d6e3ess4e065k2.help//beyin1/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC SAATİ VP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
-https://andro.evrenesoglu243.click/checklist/batutest.m3u8
+https://andro.evrenesoglu101.click/checklist/batutest.m3u8
 
 #EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC SAATİ VP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
 https://raw.githubusercontent.com/icebu12/turbo-guacamole/refs/heads/main/streams2/stream_androstreamlivebiraz1.m3u8
-
-#EXTINF:-1 tvg-id="bei-nsport3" tvg-name="BEİNSPORT3" group-title="⚽ SPOR KANALLARI",BEİNSPORT3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
-https://andro.evrenesoglu243.click/checklist/androstreamlivebs3.m3u8
-
-#EXTINF:-1 tvg-id="bei-nmax-2" tvg-name="BEİNMAX 2" group-title="⚽ SPOR KANALLARI",BEİNMAX 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; SM-G935F Build/PI; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.54 Mobile Safari/537.36 Vinebre
-https://andro.evrenesoglu243.click/checklist/androstreamlivebsm2.m3u8
-
-#EXTINF:-1 tvg-id="ti-vi-bu-spor-2" tvg-name="TİVİBU SPOR 2" group-title="⚽ SPOR KANALLARI",TİVİBU SPOR 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36
-https://andro.evrenesoglu243.click/checklist/androstreamlivets2.m3u8
 
 #EXTINF:-1 tvg-id="a-spor-hd" tvg-name="A.SPOR HD" group-title="⚽ SPOR KANALLARI",A.SPOR HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/30.0 Chrome/143.0.0.0 Mobile Safari/537.36
@@ -353,15 +315,11 @@ https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8
 
 #EXTINF:-1 tvg-id="bei-nsport2" tvg-name="BEİNSPORT2" group-title="⚽ SPOR KANALLARI",BEİNSPORT2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36
-https://ladyboy.ardastream2.cfd//b2/index.m3u8
+https://css.d6e3ess4e065k2.help//b2/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="fox-sports-1" tvg-name="FOX-Sports-1" group-title="⚽ SPOR KANALLARI",FOX-Sports-1
 #EXTVLCOPT:http-user-agent=double_redirect
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
-
-#EXTINF:-1 tvg-id="euro-spor-1" tvg-name="EURO SPOR 1" group-title="⚽ SPOR KANALLARI",EURO SPOR 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36
-https://andro.evrenesoglu243.click/checklist/androstreamlivees1.m3u8
 
 #EXTINF:-1 tvg-id="fb-tv" tvg-name="FB TV" group-title="⚽ SPOR KANALLARI",FB TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/28.0 Chrome/130.0.0.0 Mobile Safari/537.36
@@ -381,10 +339,6 @@ https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="trt-spor" tvg-name="TRT SPOR" group-title="⚽ SPOR KANALLARI",TRT SPOR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36
 https://tv-trtspor1.medya.trt.com.tr/master.m3u8
-
-#EXTINF:-1 tvg-id="s-sport-1" tvg-name="S SPORT 1" group-title="⚽ SPOR KANALLARI",S SPORT 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
-https://andro.evrenesoglu243.click/checklist/androstreamlivess1.m3u8
 
 #EXTINF:-1 tvg-id="tabi-spor-4" tvg-name="TABİ SPOR 4" group-title="⚽ SPOR KANALLARI",TABİ SPOR 4
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)' -H 'Proxy-Connection: Keep-Alive'
@@ -409,8 +363,8 @@ https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/bein4/index.m3u8
 #EXTINF:-1 tvg-id="beINSports5.tr" tvg-name="BeIN Sports 5 HD (Alemdar CDN)" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png" group-title="⚽ SPOR KANALLARI",BeIN Sports 5 HD (Alemdar CDN)
 https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/bein5/index.m3u8
 
-#EXTINF:-1 tvg-id="Kanal24.tr" tvg-name="24 TV HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/24tv.png" group-title="📰 HABER KANALLARI",24 TV HD
-https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8
+#EXTINF:-1 tvg-id="TabiiSpor8.tr" tvg-name="tabii Spor 8 HD (UEFA Maçları)" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" group-title="⚽ SPOR KANALLARI",tabii Spor 8 HD (UEFA Maçları)
+https://vL9nQ2sH5tW1mR7xP4zK8gJ3k.medya.trt.com.tr/master.m3u8
 
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A Haber HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ahaber.png" group-title="📰 HABER KANALLARI",A Haber HD
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
@@ -535,6 +489,9 @@ https://mahmutabi.qzz.io/images/7c2b7cdc-640d-4c94-8ab2-fd985d3634a3/stream.m3u8
 #EXTVLCOPT:http-user-agent=raccoon.com/9.8 (Linux;Android 14) AndroidXMedia3/1.1.1
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
 
+#EXTINF:-1 tvg-id="Cine1.tr" tvg-name="Cine 1 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cine1.png" group-title="🎬 SİNEMA & DİZİ",Cine 1 HD
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+
 #EXTINF:-1 tvg-id="DMAX.tr" tvg-name="DMAX HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/dmax.png" group-title="🦁 BELGESEL & DOĞA",DMAX HD
 https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7
 
@@ -578,6 +535,10 @@ http://45.88.139.156/yt1/naturtime.m3u8
 #EXTVLCOPT:http-user-agent=i.ptv2/9.8 (Linux;Android 17) AndroidXMedia3/1.4.1
 https://vizon5.cinemax6.com:3656/stream/play.m3u8
 
+#EXTINF:-1 tvg-id="bbce-hd" tvg-name="BBCE HD" group-title="🦁 BELGESEL & DOĞA",BBCE HD
+#EXTVLCOPT:http-user-agent=SSUserAgent
+https://one.st23.lol/hls/bbc/index.m3u8
+
 #EXTINF:-1 tvg-id="documax" tvg-name="DOCUMAX" group-title="🦁 BELGESEL & DOĞA",DOCUMAX
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/24.0 Chrome/117.0.0.0 Mobile Safari/537.36
 https://amg00090-blueantmedia-naturetime-samsungfr-yakbf.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungfr/playlist.m3u8?checkedby:MyWay
@@ -594,13 +555,9 @@ https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 16; SM-S928B Build/BP4A.251205.006)
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/siriusnature.m3u8
 
-#EXTINF:-1 tvg-id="natgeo-ppl" tvg-name="NATGEO PPL" group-title="🦁 BELGESEL & DOĞA",NATGEO PPL
-#EXTVLCOPT:http-user-agent=MediaHubMX/2
-http://sharelink.anonimltc.workers.dev/g/83tfuz.m3u8
-
 #EXTINF:-1 tvg-id="loventr" tvg-name="LoveNtR" group-title="🦁 BELGESEL & DOĞA",LoveNtR
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 17)
-http://sharelink.anonimltc.workers.dev/g/56d614.m3u8
+http://45.88.139.156/yt1/naturtime2.m3u8
 
 #EXTINF:-1 tvg-id="bbce-hd" tvg-name="BBCE HD" group-title="🦁 BELGESEL & DOĞA",BBCE HD
 #EXTVLCOPT:http-user-agent=SSUserAgent
@@ -669,5 +626,5 @@ https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 
 #EXTINF:-1 tvg-id="natgio-wld" tvg-name="NATGIO WLD" group-title="📺 DİĞER KANALLAR",NATGIO WLD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
-https://yeni.vavoo-6bb.workers.dev/?ID=1078355325.m3u8
+http://sharelink.anonimltc.workers.dev/g/ulg869.m3u8
 
