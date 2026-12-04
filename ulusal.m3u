@@ -1,8 +1,5 @@
 #EXTM3U name="Turk Ulusal & Haber Kanallari"
 
-#EXTINF:-1 tvg-id="TV360.tr" tvg-name="360 TV" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tv360.png" group-title="🇹🇷 ULUSAL KANALLAR",360 TV HD
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
-
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/atv.png" group-title="🇹🇷 ULUSAL KANALLAR",ATV HD
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 
@@ -60,9 +57,6 @@ https://tv-trtturk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTWorld.tr" tvg-name="TRT World" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtworld.png" group-title="🇹🇷 ULUSAL KANALLAR",TRT World HD
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 
-#EXTINF:-1 tvg-id="TV4.tr" tvg-name="TV4" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tv4.png" group-title="🇹🇷 ULUSAL KANALLAR",TV4 HD
-https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
-
 #EXTINF:-1 tvg-id="TV8.tr" tvg-name="TV8" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tv8.png" group-title="🇹🇷 ULUSAL KANALLAR",TV8 HD
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788
 
@@ -71,9 +65,6 @@ https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8
 
 #EXTINF:-1 tvg-id="Teve2.tr" tvg-name="Teve2" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/teve2.png" group-title="🇹🇷 ULUSAL KANALLAR",Teve2 HD
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2.m3u8
-
-#EXTINF:-1 tvg-id="Kanal24.tr" tvg-name="24 TV" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/24tv.png" group-title="🇹🇷 HABER KANALLARI",24 TV HD
-https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8
 
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A Haber" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ahaber.png" group-title="🇹🇷 HABER KANALLARI",A Haber HD
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
