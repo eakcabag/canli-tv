@@ -90,8 +90,22 @@ def detect_live_andro_domain():
         except Exception:
             pass
 
-    # Yedek arama / doğrudan kontrol
-    fallbacks = ["andro.evrenesoglu101.click", "andro.evrenesoglu219.click"]
+    # Yedek arama / doğrudan kontrol (Nuvio Anthology dahil)
+    try:
+        req = urllib.request.Request(
+            "https://raw.githubusercontent.com/falsisdev/anthology/main/providers/anthology_tv.js",
+            headers={"User-Agent": "Mozilla/5.0"},
+        )
+        with urllib.request.urlopen(req, timeout=5) as r:
+            js = r.read().decode("utf-8", errors="ignore")
+            m = re.search(r"https?://(andro\.[^/]+)", js)
+            if m and check_stream(f"https://{m.group(1)}/checklist/androstreamlivebs1.m3u8"):
+                print(f"🎯 Canlı alan adı Anthology'den bulundu: {m.group(1)}")
+                return m.group(1)
+    except Exception:
+        pass
+
+    fallbacks = ["andro.evrenesoglu255.click", "andro.evrenesoglu101.click", "andro.evrenesoglu219.click"]
     for fb in fallbacks:
         if check_stream(f"https://{fb}/checklist/androstreamlivebs1.m3u8"):
             print(f"🎯 Canlı alan adı doğrulandı: {fb}")

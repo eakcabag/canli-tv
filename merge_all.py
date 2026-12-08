@@ -17,12 +17,50 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 HOME_DIR = Path("/data/data/com.termux/files/home")
 
+CACHE_DIR = BASE_DIR / "sources_cache"
+
+REMOTE_SOURCES = [
+    (
+        "Nuvio-Anthology",
+        "https://raw.githubusercontent.com/falsisdev/anthology/main/providers/M3U/Liste/canli.m3u",
+        HOME_DIR / "anthology_raw.m3u",
+    ),
+    (
+        "CloudStream-CanliTV",
+        "https://raw.githubusercontent.com/feroxx/test/refs/heads/main/Kanallar/canlitv.m3u",
+        CACHE_DIR / "cloudstream_canlitv.m3u",
+    ),
+    (
+        "GitHub-IPTV-org",
+        "https://iptv-org.github.io/iptv/countries/tr.m3u",
+        CACHE_DIR / "iptv_org_tr.m3u",
+    ),
+    (
+        "GitHub-FreeTV",
+        "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_turkey.m3u8",
+        CACHE_DIR / "free_tv_tr.m3u",
+    ),
+]
+
+TURBOG_EXTRA = [
+    ("Idman TV HD", "⚽ SPOR KANALLARI", "https://raw.githubusercontent.com/icebug13/turbo-guacamoled/main/streams2/stream_androstreamliveidm.m3u8"),
+    ("NBA TV HD", "⚽ SPOR KANALLARI", "https://raw.githubusercontent.com/icebug13/turbo-guacamoled/main/streams2/stream_androstreamlivenba.m3u8"),
+    ("Sports TV HD", "⚽ SPOR KANALLARI", "https://raw.githubusercontent.com/icebug13/turbo-guacamoled/main/streams2/stream_androstreamlivesptstv.m3u8"),
+    ("TJK TV HD", "⚽ SPOR KANALLARI", "https://raw.githubusercontent.com/icebug13/turbo-guacamoled/main/streams2/stream_androstreamlivetjk.m3u8"),
+    ("TV8 HD (CloudStream)", "🇹🇷 ULUSAL KANALLAR", "https://raw.githubusercontent.com/icebug13/turbo-guacamoled/main/streams2/stream_androstreamlivetv8.m3u8"),
+    ("Biraz1 TV HD", "📺 DİĞER KANALLAR", "https://raw.githubusercontent.com/icebug13/turbo-guacamoled/main/streams2/stream_androstreamlivebiraz1.m3u8"),
+]
+
 SOURCES = [
     ("CanliTV", BASE_DIR / "tv.m3u"),
     ("BY-iPTV", BASE_DIR / "by_iptv.m3u"),
     ("BY-Full", BASE_DIR / "by_iptv_full.m3u"),
     ("ArdaTV", HOME_DIR / "ardatv_live.m3u"),
     ("Anthology", HOME_DIR / "anthology_raw.m3u"),
+    ("CloudStream-CanliTV", CACHE_DIR / "cloudstream_canlitv.m3u"),
+    ("CloudStream-TurboG", CACHE_DIR / "cloudstream_turbog.m3u"),
+    ("GitHub-IPTV-org", CACHE_DIR / "iptv_org_tr.m3u"),
+    ("GitHub-FreeTV", CACHE_DIR / "free_tv_tr.m3u"),
 ]
 
 ADULT_FILTER_RE = re.compile(
@@ -208,7 +246,29 @@ def build_clean_meta(entry: dict, title: str, group: str) -> str:
     return f"#EXTINF:-1 {' '.join(attrs)},{title}"
 
 
+def refresh_remote_sources() -> None:
+    """Nuvio (Anthology), CloudStream ve GitHub IPTV listelerini tazeler."""
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    for tag, url, dest in REMOTE_SOURCES:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": DEFAULT_UA})
+            with urllib.request.urlopen(req, timeout=12, context=SSL_CTX) as resp:
+                data = resp.read().decode("utf-8", errors="ignore")
+            if "#EXTINF" in data:
+                dest.write_text(data, encoding="utf-8")
+                print(f"🌐 {tag} güncellendi ({data.count('#EXTINF')} kanal)")
+        except Exception as e:
+            print(f"⚠️ {tag} indirilemedi (mevcut önbellek kullanılacak): {e}")
+
+    # CloudStream Turbo-Guacamole ek kanalları
+    tg_lines = ["#EXTM3U\n"]
+    for title, group, url in TURBOG_EXTRA:
+        tg_lines.append(f'#EXTINF:-1 group-title="{group}",{title}\n{url}\n')
+    (CACHE_DIR / "cloudstream_turbog.m3u").write_text("".join(tg_lines), encoding="utf-8")
+
+
 def merge_all() -> Path:
+    refresh_remote_sources()
     candidates = []
     seen_urls = set()
 
