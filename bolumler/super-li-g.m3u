@@ -14,6 +14,10 @@ https://raw.githubusercontent.com/kadirsener1/247/refs/heads/main/cdnlive/trbein
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
 https://raw.githubusercontent.com/icebug13/turbo-guacamoled/refs/heads/main/streams2/stream_androstreamlivebiraz1.m3u8
 
+#EXTINF:-1 tvg-id="bei-nsport3" tvg-name="BEİNSPORT3" tvg-lang="tr" group-title="SÜPER LİG",BEİNSPORT3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
+https://andro.evrenesoglu101.click/checklist/androstreamlivebs3.m3u8
+
 #EXTINF:-1 tvg-id="bei-nsport4" tvg-name="BEİNSPORT4" tvg-lang="tr" group-title="SÜPER LİG",BEİNSPORT4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8
@@ -21,6 +25,10 @@ https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8
 #EXTINF:-1 tvg-id="bei-nmax-1" tvg-name="BEİNMAX 1" tvg-lang="tr" group-title="SÜPER LİG",BEİNMAX 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; SM-G935F Build/PI; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.54 Mobile Safari/537.36 Vinebre
 https://andro.evrenesoglu101.click/checklist/androstreamlivebsm1.m3u8
+
+#EXTINF:-1 tvg-id="bei-nmax-2" tvg-name="BEİNMAX 2" tvg-lang="tr" group-title="SÜPER LİG",BEİNMAX 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; SM-G935F Build/PI; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.54 Mobile Safari/537.36 Vinebre
+https://andro.evrenesoglu101.click/checklist/androstreamlivebsm2.m3u8
 
 #EXTINF:-1 tvg-id="ti-vi-bu-spor-1" tvg-name="TİVİBU SPOR 1" tvg-lang="tr" group-title="SÜPER LİG",TİVİBU SPOR 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36

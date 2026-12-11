@@ -78,6 +78,10 @@ https://raw.githubusercontent.com/kadirsener1/247/refs/heads/main/cdnlive/trbein
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
 https://raw.githubusercontent.com/icebug13/turbo-guacamoled/refs/heads/main/streams2/stream_androstreamlivebiraz1.m3u8
 
+#EXTINF:-1 tvg-id="bei-nsport3" tvg-name="BEİNSPORT3" tvg-lang="tr" group-title="SÜPER LİG",BEİNSPORT3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
+https://andro.evrenesoglu101.click/checklist/androstreamlivebs3.m3u8
+
 #EXTINF:-1 tvg-id="bei-nsport4" tvg-name="BEİNSPORT4" tvg-lang="tr" group-title="SÜPER LİG",BEİNSPORT4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8
@@ -85,6 +89,10 @@ https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8
 #EXTINF:-1 tvg-id="bei-nmax-1" tvg-name="BEİNMAX 1" tvg-lang="tr" group-title="SÜPER LİG",BEİNMAX 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; SM-G935F Build/PI; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.54 Mobile Safari/537.36 Vinebre
 https://andro.evrenesoglu101.click/checklist/androstreamlivebsm1.m3u8
+
+#EXTINF:-1 tvg-id="bei-nmax-2" tvg-name="BEİNMAX 2" tvg-lang="tr" group-title="SÜPER LİG",BEİNMAX 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; SM-G935F Build/PI; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.54 Mobile Safari/537.36 Vinebre
+https://andro.evrenesoglu101.click/checklist/androstreamlivebsm2.m3u8
 
 #EXTINF:-1 tvg-id="ti-vi-bu-spor-1" tvg-name="TİVİBU SPOR 1" tvg-lang="tr" group-title="SÜPER LİG",TİVİBU SPOR 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36
@@ -166,6 +174,30 @@ http://exchange.cdnrdn.com:9090/TR-N/SINEMA_TV_HD-tr/tracks-v1a1/mono.m3u8?token
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586
 https://catcast.ismailturret.workers.dev/playercinema-marvel.m3u8
 
+#EXTINF:-1 tvg-id="salon-1" tvg-name="SALON 1" tvg-lang="tr" group-title="SİNEMA TV",SALON 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/sinemaaksiyon/index.m3u8
+
+#EXTINF:-1 tvg-id="salon-2" tvg-name="SALON 2" tvg-lang="tr" group-title="SİNEMA TV",SALON 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/bsseries1/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+
+#EXTINF:-1 tvg-id="salon-4" tvg-name="SALON 4" tvg-lang="tr" group-title="SİNEMA TV",SALON 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/bsseries3/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+
+#EXTINF:-1 tvg-id="salon-24s" tvg-name="SALON 24s" tvg-lang="tr" group-title="SİNEMA TV",SALON 24s
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/bsseries4/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+
+#EXTINF:-1 tvg-id="salon-24s" tvg-name="SALON 24s" tvg-lang="tr" group-title="SİNEMA TV",SALON 24s
+#EXTVLCOPT:http-user-agent=googleusercontent
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/box1/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+
+#EXTINF:-1 tvg-id="salon-24s" tvg-name="SALON 24s" tvg-lang="tr" group-title="SİNEMA TV",SALON 24s
+#EXTVLCOPT:http-user-agent=googleusercontent
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/box3/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+
 #EXTINF:-1 tvg-id="discovery-s" tvg-name="Discovery S" tvg-lang="tr" group-title="BELGESEL TV",Discovery S
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 16; SM-S928B Build/BP4A.251205.006)
 https://raw.githubusercontent.com/sunarproje/yt/main/streams/hayvan.m3u8
@@ -185,10 +217,6 @@ https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="tgrt-hd" tvg-name="TGRT HD" tvg-lang="tr" group-title="BELGESEL TV",TGRT HD
 #EXTVLCOPT:http-user-agent=stagefright/1.2 (Linux;Android 14)
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/chunks.m3u8
-
-#EXTINF:-1 tvg-id="idx-hd" tvg-name="IDX HD" tvg-lang="tr" group-title="BELGESEL TV",IDX HD
-#EXTVLCOPT:http-user-agent=Player (Linux; Android 17)
-http://sharelink.anonimltc.workers.dev/g/cqgjtc.m3u8
 
 #EXTINF:-1 tvg-id="m-turk-tv" tvg-name="M TURK TV" tvg-lang="tr" group-title="BELGESEL TV",M TURK TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36

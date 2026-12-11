@@ -65,9 +65,6 @@ https://nhl-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RealMadridTV.tr" tvg-name="Real Madrid TV" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/realmadridtv.png" group-title="🇹🇷 SPOR KANALLARI",Real Madrid TV HD
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
 
-#EXTINF:-1 tvg-id="RedBullTV.tr" tvg-name="Red Bull TV" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/redbulltv.png" group-title="🇹🇷 SPOR KANALLARI",Red Bull TV HD
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
-
 #EXTINF:-1 tvg-id="SSport2.tr" tvg-name="S Sport 2" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ssport.png" tvg-backup="https://css.d6e3eds5e065t5.help//s-sport2/tracks-v1a1/mono.m3u8" group-title="🇹🇷 SPOR KANALLARI",S Sport 2 HD
 https://andro.evrenesoglu101.click/checklist/androstreamlivess2.m3u8
 

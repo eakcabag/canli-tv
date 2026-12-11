@@ -20,17 +20,11 @@ https://romania.1stream.online/o4/nat_geo_wild_hd_tr/mono.m3u8?token=68a7febf0db
 #EXTINF:-1 tvg-name="NATGIO WLD" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",NATGIO WLD
 https://vavoo-php.vivoxtv.workers.dev/?ID=1078355325.m3u8
 #EXTINF:-1 tvg-name="LOCA-24s" http-user-agent="googleusercontent",LOCA-24s
-https://cors.ixigo.es/https://tv.arectv29.sbs/live/sinemaaksiyon2.m3u8
-#EXTINF:-1 tvg-name="LOCA-24s" http-user-agent="googleusercontent",LOCA-24s
-https://cors.proxy.prometko.si/http://65.108.239.207/bsstars/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+https://cors.proxy.prometko.si/http://65.108.239.207/bsturk/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
 #EXTINF:-1 tvg-name="LOCA-24s" http-user-agent="Dalvik/2.1.0 (Linux; U; Android 17; SM-S928B Build/CP2A.260605.016)",LOCA-24s
 http://217.117.29.109:80/fx/hls/fluxtv/index.m3u8
 #EXTINF:-1 tvg-name="LOCA-24s" http-user-agent="Dalvik/2.1.0 (Linux; U; Android 17; SM-S928B Build/CP2A.260605.016)",LOCA-24s
 https://cors.inspireui.com/https://s1.bunnycdn7581.xyz/cdn/bpremier.m3u8
-#EXTINF:-1 tvg-name="LOCA-24sA" http-user-agent="com.dsmart.go.android/3.5.12",LOCA-24sA
-https://bydenesene.site/dgo/haper.m3u8?id=22895
-#EXTINF:-1 tvg-name="LOCA-24sA" http-user-agent="com.dsmart.go.android/3.5.12",LOCA-24sA
-https://cors.ixigo.es/https://tv.arectv29.sbs/live/mvturk.m3u8
 #EXTINF:-1 tvg-name="SİNE PR" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",SİNE PR
 http://exchange.cdnrdn.com:9090/TR-N/SINEMA_1001_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-name="SİNE PR" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",SİNE PR
@@ -97,16 +91,12 @@ https://raw.githubusercontent.com/icebug13/turbo-guacamoled/refs/heads/main/stre
 https://cdniptvpotok.com/player/ontvplayerjs.html?file=https://cdn2.freednsserc.xyz/assets/7.js?.m3u8
 #EXTINF:-1 tvg-name="BEİNSPORT3" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",BEİNSPORT3
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs3.m3u8
-#EXTINF:-1 tvg-name="BEİNSPORT3" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",BEİNSPORT3
-https://carry-cors.ulam.tech/
 #EXTINF:-1 tvg-name="BEİNSPORT4" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",BEİNSPORT4
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8
 #EXTINF:-1 tvg-name="BEİNMAX 1" http-user-agent="Mozilla/5.0 (Linux; Android 9; SM-G935F Build/PI; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.54 Mobile Safari/537.36 Vinebre",BEİNMAX 1
 https://andro.evrenesoglu101.click/checklist/androstreamlivebsm1.m3u8
 #EXTINF:-1 tvg-name="BEİNMAX 2" http-user-agent="Mozilla/5.0 (Linux; Android 9; SM-G935F Build/PI; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.54 Mobile Safari/537.36 Vinebre",BEİNMAX 2
 https://andro.evrenesoglu101.click/checklist/androstreamlivebsm2.m3u8
-#EXTINF:-1 tvg-name="BEİNMAX 2" http-user-agent="Mozilla/5.0 (Linux; Android 9; SM-G935F Build/PI; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.54 Mobile Safari/537.36 Vinebre",BEİNMAX 2
-https://cors.zonos.com/https://oh.mevzuhls24.cfd/yayinbm2.m3u8
 #EXTINF:-1 tvg-name="TİVİBU SPOR 1" http-user-agent="Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36",TİVİBU SPOR 1
 https://andro.evrenesoglu101.click/checklist/androstreamlivets1.m3u8
 #EXTINF:-1 tvg-name="TİVİBU SPOR 2" http-user-agent="Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36",TİVİBU SPOR 2
@@ -330,9 +320,9 @@ https://www.shorturl.at/owBH4
 #EXTINF:-1 tvg-name="FIGHT BOX" http-user-agent="Mozilla/5.0 (Linux; Android 9; CLT-L09) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/10.2 Chrome/71.0.3578.99 Mobile Safari/537.36",FIGHT BOX
 https://href.li/?
 #EXTINF:-1 tvg-name="SALON 3" http-user-agent="googleusercontent",SALON 3
-https://cors.proxy.prometko.si/http://65.108.239.207/bsseries2/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
-#EXTINF:-1 tvg-name="SALON 3" http-user-agent="googleusercontent",SALON 3
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="SALON 3" http-user-agent="googleusercontent",SALON 3
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/bsseries2/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
 #EXTINF:-1 tvg-name="Dünya tv" http-user-agent="Version/4.0 Chrome/76.0.3809.132 Mobile Safari/537.36 Vinebre",Dünya tv
 https://tv.sarcheshmeh.us/m/name=Welcome
 #EXTINF:-1 tvg-name="TARİH TV" http-user-agent="Mozilla/5.0",TARİH TV
@@ -457,18 +447,18 @@ https://amg00090-blueantmedia-naturetime-samsungfr-yakbf.amagi.tv/playlist/amg00
 http://exchange.cdnrdn.com:9090/TR-N/SINEMA_TV_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-name="SİNE A2" http-user-agent="Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586",SİNE A2
 https://catcast.ismailturret.workers.dev/playercinema-marvel.m3u8
-#EXTINF:-1 tvg-name="SALON 1" http-user-agent="googleusercontent",SALON 1
-https://cors.proxy.prometko.si/http://65.108.239.207/mvturk/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+#EXTINF:-1 tvg-name="SALON 1" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",SALON 1
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/sinemaaksiyon/index.m3u8
 #EXTINF:-1 tvg-name="SALON 2" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",SALON 2
-https://cors.proxy.prometko.si/http://65.108.239.207/bsseries1/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/bsseries1/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
 #EXTINF:-1 tvg-name="SALON 4" http-user-agent="Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586",SALON 4
-https://cors.proxy.prometko.si/http://65.108.239.207/bsseries3/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/bsseries3/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
 #EXTINF:-1 tvg-name="SALON 24s" http-user-agent="Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36",SALON 24s
-https://cors.proxy.prometko.si/http://65.108.239.207/bsseries4/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/bsseries4/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
 #EXTINF:-1 tvg-name="SALON 24s" http-user-agent="googleusercontent",SALON 24s
-https://cors.proxy.prometko.si/http://65.108.239.207/box1/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/box1/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
 #EXTINF:-1 tvg-name="SALON 24s" http-user-agent="googleusercontent",SALON 24s
-https://cors.proxy.prometko.si/http://65.108.239.207/box3/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/box3/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
 #EXTINF:-1 tvg-name="YERLİ FİLMLERİ 2" http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/24.0 Chrome/117.0.0.0 Mobile Safari/537.36",YERLİ FİLMLERİ 2
 https://filmizlehell.net/tur/11-yerli-film-001
 #EXTINF:-1 tvg-name="MISIR HAZİNESİNİ" http-user-agent="Version/4.0 Chrome/76.0.3809.132 Mobile Safari/537.36 Vinebre",MISIR HAZİNESİNİ

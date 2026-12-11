@@ -42,3 +42,27 @@ http://exchange.cdnrdn.com:9090/TR-N/SINEMA_TV_HD-tr/tracks-v1a1/mono.m3u8?token
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586
 https://catcast.ismailturret.workers.dev/playercinema-marvel.m3u8
 
+#EXTINF:-1 tvg-id="salon-1" tvg-name="SALON 1" tvg-lang="tr" group-title="SİNEMA TV",SALON 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/sinemaaksiyon/index.m3u8
+
+#EXTINF:-1 tvg-id="salon-2" tvg-name="SALON 2" tvg-lang="tr" group-title="SİNEMA TV",SALON 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/bsseries1/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+
+#EXTINF:-1 tvg-id="salon-4" tvg-name="SALON 4" tvg-lang="tr" group-title="SİNEMA TV",SALON 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/bsseries3/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+
+#EXTINF:-1 tvg-id="salon-24s" tvg-name="SALON 24s" tvg-lang="tr" group-title="SİNEMA TV",SALON 24s
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/bsseries4/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+
+#EXTINF:-1 tvg-id="salon-24s" tvg-name="SALON 24s" tvg-lang="tr" group-title="SİNEMA TV",SALON 24s
+#EXTVLCOPT:http-user-agent=googleusercontent
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/box1/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+
+#EXTINF:-1 tvg-id="salon-24s" tvg-name="SALON 24s" tvg-lang="tr" group-title="SİNEMA TV",SALON 24s
+#EXTVLCOPT:http-user-agent=googleusercontent
+https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/box3/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+
