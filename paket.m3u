@@ -112,9 +112,6 @@ https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 #EXTINF:-1 tvg-id="KanalD.tr@SD" tvg-name="Kanal D (Turkiye) (1080p)" tvg-logo="https://i.imgur.com/9o1atM6.png" group-title="🇹🇷 ULUSAL KANALLAR",Kanal D (Turkiye) (1080p)
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 
-#EXTINF:-1 tvg-id="NOW.tr@SD" tvg-name="NOW (720p)" tvg-logo="https://i.imgur.com/5EYjWK7.png" group-title="🇹🇷 ULUSAL KANALLAR",NOW (720p)
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
-
 #EXTINF:-1 tvg-id="TV8.tr@SD" tvg-name="TV8 (Turkiye) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png" group-title="🇹🇷 ULUSAL KANALLAR",TV8 (Turkiye) (1080p)
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
 
@@ -204,9 +201,6 @@ https://streams.sofast.tv/ptnr-yupptv/title-SPORT-FISHING-TV-ENG_yupptv/v1/maste
 
 #EXTINF:-1 tvg-id="SportsTV.tr" tvg-name="Sports TV HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sportstv.png" group-title="⚽ SPOR KANALLARI",Sports TV HD
 https://andro.evrenesoglu101.click/checklist/androstreamlivesptstv.m3u8
-
-#EXTINF:-1 tvg-id="TJKTV.tr" tvg-name="TJK TV HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tjktv.png" group-title="⚽ SPOR KANALLARI",TJK TV HD
-https://tjktv-live.tjk.org/tjktv.m3u8
 
 #EXTINF:-1 tvg-id="TRTSpor.tr" tvg-name="TRT Spor HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtspor.png" group-title="⚽ SPOR KANALLARI",TRT Spor HD
 https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor
@@ -329,7 +323,11 @@ https://raw.githubusercontent.com/icebug13/turbo-guacamoled/refs/heads/main/stre
 
 #EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC-SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC-SAATİ VP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-https://ds.s6e1tss9e06100.help//beyin1/tracks-v1a1/mono.m3u8
+https://ds.s4r1tss9e06500.help//beyin1/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC SAATİ VP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Safari/605.1.15
+https://bc4livecdn1001.shop/601/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC SAATİ VP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
@@ -345,7 +343,7 @@ https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8
 
 #EXTINF:-1 tvg-id="bei-nsport2" tvg-name="BEİNSPORT2" group-title="⚽ SPOR KANALLARI",BEİNSPORT2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36
-https://ds.s6e1tss9e06100.help//b2/tracks-v1a1/mono.m3u8
+https://ds.s4r1tss9e06500.help//b2/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="fox-sports-1" tvg-name="FOX-Sports-1" group-title="⚽ SPOR KANALLARI",FOX-Sports-1
 #EXTVLCOPT:http-user-agent=double_redirect
@@ -399,128 +397,8 @@ https://Pz2rT7nW1mR9sH4vL6xK3gJ5b.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TabiiSpor8.tr" tvg-name="tabii Spor 8 HD (UEFA Maçları)" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" group-title="⚽ SPOR KANALLARI",tabii Spor 8 HD (UEFA Maçları)
 https://vL9nQ2sH5tW1mR7xP4zK8gJ3k.medya.trt.com.tr/master.m3u8
 
-#EXTINF:-1 tvg-id="SportsTV.tr" tvg-name="Sports TV HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sportstv.png" group-title="⚽ SPOR KANALLARI",Sports TV HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivesptstv.m3u8
-
-#EXTINF:-1 tvg-id="CBCSport.tr" tvg-name="CBC Sport HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/cbcsport.png" group-title="⚽ SPOR KANALLARI",CBC Sport HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivecbcs.m3u8
-
-#EXTINF:-1 tvg-id="IdmanTV.tr" tvg-name="iDMAN Tv HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/idmantv.png" group-title="⚽ SPOR KANALLARI",iDMAN Tv HD
-https://andro.evrenesoglu255.click/checklist/androstreamliveidm.m3u8
-
 #EXTINF:-1 tvg-id="NBATV.tr" tvg-name="NBA TV HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/nbatv.png" group-title="⚽ SPOR KANALLARI",NBA TV HD
 http://23.237.104.106:8080/USA_NBA/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports1.tr" tvg-name="BeIN Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png" group-title="⚽ SPOR KANALLARI",BeIN Sports 1 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivebs1.m3u8
-
-#EXTINF:-1 tvg-id="beINSports2.tr" tvg-name="BeIN Sports 2 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png" group-title="⚽ SPOR KANALLARI",BeIN Sports 2 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivebs2.m3u8
-
-#EXTINF:-1 tvg-id="beINSports3.tr" tvg-name="BeIN Sports 3 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png" group-title="⚽ SPOR KANALLARI",BeIN Sports 3 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivebs3.m3u8
-
-#EXTINF:-1 tvg-id="beINSports4.tr" tvg-name="BeIN Sports 4 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png" group-title="⚽ SPOR KANALLARI",BeIN Sports 4 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivebs4.m3u8
-
-#EXTINF:-1 tvg-id="beINSports5.tr" tvg-name="BeIN Sports 5 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png" group-title="⚽ SPOR KANALLARI",BeIN Sports 5 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivebs5.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsMax1.tr" tvg-name="BeIN Sports Max 1 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png" group-title="⚽ SPOR KANALLARI",BeIN Sports Max 1 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivebsm1.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsMax2.tr" tvg-name="BeIN Sports Max 2 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png" group-title="⚽ SPOR KANALLARI",BeIN Sports Max 2 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivebsm2.m3u8
-
-#EXTINF:-1 tvg-id="SSport.tr" tvg-name="S Sport HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ssport.png" group-title="⚽ SPOR KANALLARI",S Sport HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivess1.m3u8
-
-#EXTINF:-1 tvg-id="SSport2.tr" tvg-name="S Sport 2 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ssport.png" group-title="⚽ SPOR KANALLARI",S Sport 2 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivess2.m3u8
-
-#EXTINF:-1 tvg-id="SSportPlus.tr" tvg-name="S Sport Plus HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ssport.png" group-title="⚽ SPOR KANALLARI",S Sport Plus HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivessplus1.m3u8
-
-#EXTINF:-1 tvg-id="TivibuSpor.tr" tvg-name="Tivibu Spor HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tivibuspor.png" group-title="⚽ SPOR KANALLARI",Tivibu Spor HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivets.m3u8
-
-#EXTINF:-1 tvg-id="TivibuSpor1.tr" tvg-name="Tivibu Spor 1 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tivibuspor.png" group-title="⚽ SPOR KANALLARI",Tivibu Spor 1 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivets1.m3u8
-
-#EXTINF:-1 tvg-id="TivibuSpor2.tr" tvg-name="Tivibu Spor 2 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tivibuspor.png" group-title="⚽ SPOR KANALLARI",Tivibu Spor 2 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivets2.m3u8
-
-#EXTINF:-1 tvg-id="TivibuSpor3.tr" tvg-name="Tivibu Spor 3 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tivibuspor.png" group-title="⚽ SPOR KANALLARI",Tivibu Spor 3 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivets3.m3u8
-
-#EXTINF:-1 tvg-id="TivibuSpor4.tr" tvg-name="Tivibu Spor 4 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tivibuspor.png" group-title="⚽ SPOR KANALLARI",Tivibu Spor 4 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivets4.m3u8
-
-#EXTINF:-1 tvg-id="SmartSpor1.tr" tvg-name="Smart Spor 1 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/smartspor.png" group-title="⚽ SPOR KANALLARI",Smart Spor 1 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivesm1.m3u8
-
-#EXTINF:-1 tvg-id="SmartSpor2.tr" tvg-name="Smart Spor 2 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/smartspor.png" group-title="⚽ SPOR KANALLARI",Smart Spor 2 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivesm2.m3u8
-
-#EXTINF:-1 tvg-id="EuroSport1.tr" tvg-name="Euro Sport 1 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/eurosport.png" group-title="⚽ SPOR KANALLARI",Euro Sport 1 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivees1.m3u8
-
-#EXTINF:-1 tvg-id="EuroSport2.tr" tvg-name="Euro Sport 2 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/eurosport.png" group-title="⚽ SPOR KANALLARI",Euro Sport 2 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivees2.m3u8
-
-#EXTINF:-1 tvg-id="ExxenTV.tr" tvg-name="Exxen TV HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png" group-title="⚽ SPOR KANALLARI",Exxen TV HD
-https://andro.evrenesoglu255.click/checklist/androstreamliveexn.m3u8
-
-#EXTINF:-1 tvg-id="ExxenSports1.tr" tvg-name="Exxen Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png" group-title="⚽ SPOR KANALLARI",Exxen Sports 1 HD
-https://andro.evrenesoglu255.click/checklist/androstreamliveexn1.m3u8
-
-#EXTINF:-1 tvg-id="ExxenSports2.tr" tvg-name="Exxen Sports 2 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png" group-title="⚽ SPOR KANALLARI",Exxen Sports 2 HD
-https://andro.evrenesoglu255.click/checklist/androstreamliveexn2.m3u8
-
-#EXTINF:-1 tvg-id="ExxenSports3.tr" tvg-name="Exxen Sports 3 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png" group-title="⚽ SPOR KANALLARI",Exxen Sports 3 HD
-https://andro.evrenesoglu255.click/checklist/androstreamliveexn3.m3u8
-
-#EXTINF:-1 tvg-id="ExxenSports4.tr" tvg-name="Exxen Sports 4 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png" group-title="⚽ SPOR KANALLARI",Exxen Sports 4 HD
-https://andro.evrenesoglu255.click/checklist/androstreamliveexn4.m3u8
-
-#EXTINF:-1 tvg-id="ExxenSports5.tr" tvg-name="Exxen Sports 5 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png" group-title="⚽ SPOR KANALLARI",Exxen Sports 5 HD
-https://andro.evrenesoglu255.click/checklist/androstreamliveexn5.m3u8
-
-#EXTINF:-1 tvg-id="ExxenSports6.tr" tvg-name="Exxen Sports 6 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png" group-title="⚽ SPOR KANALLARI",Exxen Sports 6 HD
-https://andro.evrenesoglu255.click/checklist/androstreamliveexn6.m3u8
-
-#EXTINF:-1 tvg-id="ExxenSports7.tr" tvg-name="Exxen Sports 7 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png" group-title="⚽ SPOR KANALLARI",Exxen Sports 7 HD
-https://andro.evrenesoglu255.click/checklist/androstreamliveexn7.m3u8
-
-#EXTINF:-1 tvg-id="ExxenSports8.tr" tvg-name="Exxen Sports 8 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png" group-title="⚽ SPOR KANALLARI",Exxen Sports 8 HD
-https://andro.evrenesoglu255.click/checklist/androstreamliveexn8.m3u8
-
-#EXTINF:-1 tvg-id="TabiiSpor.tr" tvg-name="Tabii Spor HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" group-title="⚽ SPOR KANALLARI",Tabii Spor HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivetb.m3u8
-
-#EXTINF:-1 tvg-id="TabiiSpor1.tr" tvg-name="Tabii Spor 1 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" group-title="⚽ SPOR KANALLARI",Tabii Spor 1 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivetb1.m3u8
-
-#EXTINF:-1 tvg-id="TabiiSpor2.tr" tvg-name="Tabii Spor 2 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" group-title="⚽ SPOR KANALLARI",Tabii Spor 2 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivetb2.m3u8
-
-#EXTINF:-1 tvg-id="TabiiSpor3.tr" tvg-name="Tabii Spor 3 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" group-title="⚽ SPOR KANALLARI",Tabii Spor 3 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivetb3.m3u8
-
-#EXTINF:-1 tvg-id="TabiiSpor4.tr" tvg-name="Tabii Spor 4 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" group-title="⚽ SPOR KANALLARI",Tabii Spor 4 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivetb4.m3u8
-
-#EXTINF:-1 tvg-id="TabiiSpor5.tr" tvg-name="Tabii Spor 5 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" group-title="⚽ SPOR KANALLARI",Tabii Spor 5 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivetb5.m3u8
-
-#EXTINF:-1 tvg-id="TabiiSpor6.tr" tvg-name="Tabii Spor 6 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" group-title="⚽ SPOR KANALLARI",Tabii Spor 6 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivetb6.m3u8
-
-#EXTINF:-1 tvg-id="TabiiSpor7.tr" tvg-name="Tabii Spor 7 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" group-title="⚽ SPOR KANALLARI",Tabii Spor 7 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivetb7.m3u8
-
-#EXTINF:-1 tvg-id="TabiiSpor8.tr" tvg-name="Tabii Spor 8 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" group-title="⚽ SPOR KANALLARI",Tabii Spor 8 HD
-https://andro.evrenesoglu255.click/checklist/androstreamlivetb8.m3u8
 
 #EXTINF:-1 tvg-id="Spor_TRT" tvg-name="TRT Spor" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/w750/h750/q100/13687983.png" group-title="⚽ SPOR KANALLARI",TRT Spor
 https://trt.daioncdn.net/trtspor/master.m3u8?app=web
@@ -676,6 +554,14 @@ https://saran-live.ercdn.net/fx/index.m3u8?st=uo_tiDvIzeRrTIyZ402B9g&e=173827843
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 16)
 https://v2.catcast.tv/content/50960/seg-27708705-v1-a1/index.m3u8
 
+#EXTINF:-1 tvg-id="loca-2" tvg-name="LOCA-2" group-title="🎬 SİNEMA & DİZİ",LOCA-2
+#EXTVLCOPT:http-user-agent=kanal.f/9.8 (Linux;Android 16) AndroidXMedia3/1.1.1
+http://exchange.cdnrdn.com:9090/TR-N/SINEMA_AILE_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+
+#EXTINF:-1 tvg-id="loca-3" tvg-name="LOCA-3" group-title="🎬 SİNEMA & DİZİ",LOCA-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
+http://exchange.cdnrdn.com:9090/TR-N/SINEMA_1002_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+
 #EXTINF:-1 tvg-id="loca-s" tvg-name="LOCA-S" group-title="🎬 SİNEMA & DİZİ",LOCA-S
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 17)
 https://v2.catcast.tv/content/50953/seg-27708705-v1-a1/index.m3u8
@@ -684,9 +570,9 @@ https://v2.catcast.tv/content/50953/seg-27708705-v1-a1/index.m3u8
 #EXTVLCOPT:http-user-agent=googleusercontent
 https://yayin.venomlink.com/live/mystream/index.m3u8
 
-#EXTINF:-1 tvg-id="si-ne-pf" tvg-name="SİNE PF" group-title="🎬 SİNEMA & DİZİ",SİNE PF
-#EXTVLCOPT:http-user-agent=Player (Linux; Android 17)
-https://v2.catcast.tv/content/50732/seg-27708705-v1-a1/index.m3u8
+#EXTINF:-1 tvg-id="si-ne-a1" tvg-name="SİNE A1" group-title="🎬 SİNEMA & DİZİ",SİNE A1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586
+http://exchange.cdnrdn.com:9090/TR-N/SINEMA_TV_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
 
 #EXTINF:-1 tvg-id="si-ne-a2" tvg-name="SİNE A2" group-title="🎬 SİNEMA & DİZİ",SİNE A2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586
@@ -718,7 +604,11 @@ https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/box3/index.
 
 #EXTINF:-1 tvg-id="loca-24s" tvg-name="LOCA-24s" group-title="🎬 SİNEMA & DİZİ",LOCA-24s
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 17; SM-S928B Build/CP2A.260605.016)
-http://217.117.29.109:80/fx/hls/fluxtv/index.m3u8
+http://exchange.cdnrdn.com:9090/TR-N/SINEMA_TV_2_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+
+#EXTINF:-1 tvg-id="si-ne-pr" tvg-name="SİNE PR" group-title="🎬 SİNEMA & DİZİ",SİNE PR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
+http://exchange.cdnrdn.com:9090/TR-N/SINEMA_1001_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
 
 #EXTINF:-1 tvg-id="si-ne-tb" tvg-name="SİNE TB" group-title="🎬 SİNEMA & DİZİ",SİNE TB
 #EXTVLCOPT:http-user-agent=raccoon.com/9.8 (Linux;Android 14) AndroidXMedia3/1.1.1
@@ -761,10 +651,6 @@ https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTVLCOPT:http-user-agent=stagefright/1.2 (Linux;Android 14)
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/chunks.m3u8
 
-#EXTINF:-1 tvg-id="idx-hd" tvg-name="IDX HD" group-title="🦁 BELGESEL & DOĞA",IDX HD
-#EXTVLCOPT:http-user-agent=Player (Linux; Android 17)
-http://sharelink.anonimltc.workers.dev/g/cqgjtc.m3u8
-
 #EXTINF:-1 tvg-id="m-turk-tv" tvg-name="M TURK TV" group-title="🦁 BELGESEL & DOĞA",M TURK TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36
 http://45.88.139.156/yt1/naturtime.m3u8
@@ -785,6 +671,10 @@ https://amg00090-blueantmedia-naturetime-samsungfr-yakbf.amagi.tv/playlist/amg00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/belgesel-tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="discovery-wld" tvg-name="Discovery wld" group-title="🦁 BELGESEL & DOĞA",Discovery wld
+#EXTVLCOPT:http-user-agent=Go-http-client/1.1
+http://exchange.cdnrdn.com:9090/TR-N/DISCOVERY_CHANNEL_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+
 #EXTINF:-1 tvg-id="viasat-ex" tvg-name="Viasat Ex" group-title="🦁 BELGESEL & DOĞA",Viasat Ex
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8
@@ -795,7 +685,7 @@ https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/siriusna
 
 #EXTINF:-1 tvg-id="natgeo-ppl" tvg-name="NATGEO PPL" group-title="🦁 BELGESEL & DOĞA",NATGEO PPL
 #EXTVLCOPT:http-user-agent=SSUserAgent
-https://vavoo-php.vivoxtv.workers.dev/?ID=1960546091.m3u8
+https://one.st23.lol/hls/natgeo/index.m3u8?expires=1796191200&sig=YN19IRYXK68sOhxeyE3LEg
 
 #EXTINF:-1 tvg-id="loventr" tvg-name="LoveNtR" group-title="🦁 BELGESEL & DOĞA",LoveNtR
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 17)
@@ -908,8 +798,7 @@ https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="natgio-wld" tvg-name="NATGIO WLD" group-title="📺 DİĞER KANALLAR",NATGIO WLD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
-https://vavoo-php.vivoxtv.workers.dev/?ID=1078355325.m3u8
+https://one.mariuannastluisborg.autos/hls/natgeowild/index.m3u8
 
 #EXTINF:-1 tvg-id="salon-3" tvg-name="SALON 3" group-title="📺 DİĞER KANALLAR",SALON 3
 #EXTVLCOPT:http-user-agent=googleusercontent
@@ -966,6 +855,12 @@ https://raw.githubusercontent.com/icebug13/turbo-guacamoled/main/streams2/stream
 #EXTINF:-1 tvg-id="4UTV.tr@SD" tvg-name="4U TV (720p)" tvg-logo="https://i.imgur.com/PexhKwp.png" group-title="📺 DİĞER KANALLAR",4U TV (720p)
 https://hls.4utv.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="24TV.tr@SD" tvg-name="24 TV (1080p)" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="📺 DİĞER KANALLAR",24 TV (1080p)
+https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
+
+#EXTINF:-1 tvg-id="360.tr@SD" tvg-name="360 (1080p)" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="📺 DİĞER KANALLAR",360 (1080p)
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
+
 #EXTINF:-1 tvg-id="ANews.tr@SD" tvg-name="A News (1080p)" tvg-logo="https://i.imgur.com/6tWCzTp.png" group-title="📺 DİĞER KANALLAR",A News (1080p)
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
 
@@ -1003,6 +898,9 @@ http://88.212.7.14/live/bbc_first/index.m3u8
 #EXTINF:-1 tvg-id="BiKanal.tr@SD" tvg-name="Bi Kanal (1080p)" tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" group-title="📺 DİĞER KANALLAR",Bi Kanal (1080p)
 https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
 
+#EXTINF:-1 tvg-id="BirTV.tr@SD" tvg-name="Bir TV (720p)" tvg-logo="https://birtv.tv/assets/upload/637f83951df60.png" group-title="📺 DİĞER KANALLAR",Bir TV (720p)
+https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
+
 #EXTINF:-1 tvg-id="BricveSatrancTV.tr@SD" tvg-name="Bric ve Satranc TV (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/TXDV1ty.png" group-title="📺 DİĞER KANALLAR",Bric ve Satranc TV (480p) [Not 24/7]
 http://139.162.182.79/live/test/index.m3u8
 
@@ -1036,6 +934,9 @@ https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
 #EXTINF:-1 tvg-id="ETVManisa.tr@SD" tvg-name="ETV Manisa (1080p) [Not 24/7]" tvg-logo="https://i.ibb.co/QKXtdkz/sOd3INg.png" group-title="📺 DİĞER KANALLAR",ETV Manisa (1080p) [Not 24/7]
 https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8
 
+#EXTINF:-1 tvg-id="EuroStar.tr@SD" tvg-name="EuroStar (1080p)" tvg-logo="https://i.imgur.com/kb165Ot.png" group-title="📺 DİĞER KANALLAR",EuroStar (1080p)
+https://parsa-tv.ya267961.workers.dev/Euro-Star
+
 #EXTINF:-1 tvg-id="FortunaTV.tr@SD" tvg-name="Fortuna TV (720p)" tvg-logo="https://i.imgur.com/ZbUSlOC.png" group-title="📺 DİĞER KANALLAR",Fortuna TV (720p)
 https://edge1.socialsmart.tv/ftvturk/bant1/playlist.m3u8
 
@@ -1062,9 +963,6 @@ https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Kanal32.tr@SD" tvg-name="Kanal 32 (720p) [Not 24/7]" group-title="📺 DİĞER KANALLAR",Kanal 32 (720p) [Not 24/7]
 https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Kanal33.tr@SD" tvg-name="Kanal 33 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/5WYaoFZ.png" group-title="📺 DİĞER KANALLAR",Kanal 33 (720p) [Not 24/7]
-https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Kanal58.tr@SD" tvg-name="Kanal 58 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Rgc66sv.png" group-title="📺 DİĞER KANALLAR",Kanal 58 (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
@@ -1102,6 +1000,9 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91
 #EXTINF:-1 tvg-id="MaviKaradenizTV.tr@SD" tvg-name="MaviKaradeniz TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/wyWappU.png" group-title="📺 DİĞER KANALLAR",MaviKaradeniz TV (1080p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MedMuzik.tr@SD" tvg-name="Med Muzik (1080p)" tvg-logo="https://i.imgur.com/gtUFmCD.png" group-title="📺 DİĞER KANALLAR",Med Muzik (1080p)
+http://54.36.110.140/live3/live3.m3u8
+
 #EXTINF:-1 tvg-id="MekameleenTV.tr@SD" tvg-name="Mekameleen TV (1080p)" tvg-logo="https://i.imgur.com/q7iVchl.png" group-title="📺 DİĞER KANALLAR",Mekameleen TV (1080p)
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 
@@ -1119,6 +1020,9 @@ https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NationalGeographicWild.tr@SD" tvg-name="National Geographic Wild (Turkiye) (1080p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="📺 DİĞER KANALLAR",National Geographic Wild (Turkiye) (1080p) [Geo-blocked]
 https://saran-live.ercdn.net/natgeowild/index.m3u8
+
+#EXTINF:-1 tvg-id="OBBTV.tr@SD" tvg-name="OBB TV (480p)" tvg-logo="https://obbtv.com/obbtv-yeni/assets/logo.png" group-title="📺 DİĞER KANALLAR",OBB TV (480p)
+https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8
 
 #EXTINF:-1 tvg-id="OlayTurkTV.tr@SD" tvg-name="OlayTurk TV (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/e9ca6gc.png" group-title="📺 DİĞER KANALLAR",OlayTurk TV (720p) [Geo-blocked]
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
@@ -1162,6 +1066,9 @@ https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8
 
 #EXTINF:-1 tvg-id="TV1.tr@SD" tvg-name="TV 1 (Turkiye) (720p)" tvg-logo="https://i.imgur.com/8CtrYVb.png" group-title="📺 DİĞER KANALLAR",TV 1 (Turkiye) (720p)
 https://edge1.socialsmart.tv/tv1/bant1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TV4.tr@SD" tvg-name="TV 4 (1080p)" tvg-logo="https://i.imgur.com/UpsQsbd.png" group-title="📺 DİĞER KANALLAR",TV 4 (1080p)
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
 
 #EXTINF:-1 tvg-id="TV42.tr@SD" tvg-name="TV 42 (1080p)" tvg-logo="https://www.tv42.com.tr/logo.png" group-title="📺 DİĞER KANALLAR",TV 42 (1080p)
 https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
