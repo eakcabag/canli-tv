@@ -34,10 +34,6 @@ https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:60.0) Gecko/20100101
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 
-#EXTINF:-1 tvg-id="canal-sport" tvg-name="CANAL SPORT" tvg-lang="tr" group-title="SPOR TV",CANAL SPORT
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
-
 #EXTINF:-1 tvg-id="bein-spor-ex" tvg-name="BEIN SPOR EX" tvg-lang="tr" group-title="SPOR TV",BEIN SPOR EX
 #EXTVLCOPT:http-user-agent=SelcukSportsᴴᴰ/12.0 (Linux;Android 9) ExoPlayerLib/2.10.1
 https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8

@@ -70,7 +70,7 @@ http://bossabit.sbs/play.html?b=1&_1=7d5ab03c6a5ff8ad7f.pages.dev&_2=f6e33e69e0f
 #EXTINF:-1 tvg-name="MAC SAATİ.VP" http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/30.0 Chrome/143.0.0.0 Mobile Safari/537.36",MAC SAATİ.VP
 https://raw.githubusercontent.com/zankyu1w0/xorak/refs/heads/main/yula/ceydub1.m3u8
 #EXTINF:-1 tvg-name="MAC-SAATİ VP" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",MAC-SAATİ VP
-https://ds.s4r1tss9e06500.help//beyin1/tracks-v1a1/mono.m3u8
+https://ds.s4r1tss2e06500.help//beyin1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="MAC-SAATİ VP" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",MAC-SAATİ VP
 https://raw.githubusercontent.com/icebug13/turbo-guacamoled/refs/heads/main/streams3/bein-sports-1.m3u8
 #EXTINF:-1 tvg-name="MAC-SAATİ VP" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",MAC-SAATİ VP
@@ -138,7 +138,7 @@ https://cors.proxy.prometko.si/
 #EXTINF:-1 tvg-name="BEİNSPORT2" http-user-agent="Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36",BEİNSPORT2
 https://cors.selfpromote.ro/
 #EXTINF:-1 tvg-name="BEİNSPORT2" http-user-agent="Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36",BEİNSPORT2
-https://ds.s4r1tss9e06500.help//b2/tracks-v1a1/mono.m3u8
+https://ds.s4r1tss2e06500.help//b2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="FOX-Sports-1" http-user-agent="double_redirect",FOX-Sports-1
 https://ilovetoplay.xyz/
 #EXTINF:-1 tvg-name="FOX-Sports-1" http-user-agent="double_redirect",FOX-Sports-1
@@ -304,9 +304,9 @@ https://uwsprtsfrmr2.site/player.php?channel=15&302=1
 #EXTINF:-1 tvg-name="YENİ SEZON" http-user-agent="Mozilla/5.0 (Linux; Android 9; CLT-L09) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/10.1 Chrome/71.0.3578.99 Mobile Safari/537.36",YENİ SEZON
 https://cdn.crazywatch.tk/palx/Serie/aHR0cHM6Ly9kaXppcGFsNjExLmNvbS9kaXppL3Nva2FnaW4tY29jdWtsYXJp
 #EXTINF:-1 tvg-name="BluTv Dizi VİP2" http-user-agent="Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586",BluTv Dizi VİP2
-https://dizipal102.cloud/
+https://dizibal.org/diziler?tur=&platform=blutv&ulke=&yil=&sirala=populer
 #EXTINF:-1 tvg-name="BluTv Dizi VİP2" http-user-agent="Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586",BluTv Dizi VİP2
-https://dizipalorjinal31.com/diziler?sort=popular
+https://dizipal102.cloud/
 #EXTINF:-1 tvg-name="S SPORT 1" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",S SPORT 1
 https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8
 #EXTINF:-1 tvg-name="S SPORT 1" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",S SPORT 1
@@ -320,9 +320,9 @@ https://www.shorturl.at/owBH4
 #EXTINF:-1 tvg-name="FIGHT BOX" http-user-agent="Mozilla/5.0 (Linux; Android 9; CLT-L09) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/10.2 Chrome/71.0.3578.99 Mobile Safari/537.36",FIGHT BOX
 https://href.li/?
 #EXTINF:-1 tvg-name="SALON 3" http-user-agent="googleusercontent",SALON 3
-https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+https://cors.proxy.prometko.si/http://65.108.239.207/bsseries2/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
 #EXTINF:-1 tvg-name="SALON 3" http-user-agent="googleusercontent",SALON 3
-https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/bsseries2/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Dünya tv" http-user-agent="Version/4.0 Chrome/76.0.3809.132 Mobile Safari/537.36 Vinebre",Dünya tv
 https://tv.sarcheshmeh.us/m/name=Welcome
 #EXTINF:-1 tvg-name="TARİH TV" http-user-agent="Mozilla/5.0",TARİH TV
@@ -446,17 +446,17 @@ http://exchange.cdnrdn.com:9090/TR-N/SINEMA_TV_HD-tr/tracks-v1a1/mono.m3u8?token
 #EXTINF:-1 tvg-name="SİNE A2" http-user-agent="Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586",SİNE A2
 https://catcast.ismailturret.workers.dev/playercinema-marvel.m3u8
 #EXTINF:-1 tvg-name="SALON 1" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",SALON 1
-https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/sinemaaksiyon/index.m3u8
+https://cors.proxy.prometko.si/http://65.108.239.207/sinemaaksiyon/index.m3u8
 #EXTINF:-1 tvg-name="SALON 2" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",SALON 2
-https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/bsseries1/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+https://cors.proxy.prometko.si/http://65.108.239.207/bsseries1/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
 #EXTINF:-1 tvg-name="SALON 4" http-user-agent="Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586",SALON 4
-https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/bsseries3/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+https://cors.proxy.prometko.si/http://65.108.239.207/bsseries3/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
 #EXTINF:-1 tvg-name="SALON 24s" http-user-agent="Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36",SALON 24s
-https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/bsseries4/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+https://cors.proxy.prometko.si/http://65.108.239.207/bsseries4/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
 #EXTINF:-1 tvg-name="SALON 24s" http-user-agent="googleusercontent",SALON 24s
-https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/box1/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+https://cors.proxy.prometko.si/http://65.108.239.207/box1/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
 #EXTINF:-1 tvg-name="SALON 24s" http-user-agent="googleusercontent",SALON 24s
-https://metvmetv03.lxi.be/proxypatron.php/?url=http://65.108.239.207/box3/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+https://cors.proxy.prometko.si/http://65.108.239.207/box3/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
 #EXTINF:-1 tvg-name="YERLİ FİLMLERİ 2" http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/24.0 Chrome/117.0.0.0 Mobile Safari/537.36",YERLİ FİLMLERİ 2
 https://www.filmizyon.net/tur/yerli-film-izle/
 #EXTINF:-1 tvg-name="MISIR HAZİNESİNİ" http-user-agent="Version/4.0 Chrome/76.0.3809.132 Mobile Safari/537.36 Vinebre",MISIR HAZİNESİNİ
@@ -468,7 +468,7 @@ https://dizilab.to/dizi/game-of-thrones-hd7/
 #EXTINF:-1 tvg-name="EXXEN DİZİ VP2" http-user-agent="Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586",EXXEN DİZİ VP2
 https://arenamovies.online/palx/
 #EXTINF:-1 tvg-name="EXXEN DİZİ VP2" http-user-agent="Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586",EXXEN DİZİ VP2
-https://dizipalorjinal31.com/diziler?sort=popular
+https://dizibal.org/diziler?tur=&platform=exxen&ulke=&yil=&sirala=populer
 #EXTINF:-1 tvg-name="Vilp dizi pal" http-user-agent="Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586",Vilp dizi pal
 https://dizipalorjinal31.com/diziler?sort=popular
 #EXTINF:-1 tvg-name="BluTv Dizi VİP1" http-user-agent="Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586",BluTv Dizi VİP1
@@ -482,6 +482,4 @@ https://www.dizibox.live/diziler/westworld-hd/#episodes
 #EXTINF:-1 tvg-name="Dizi blumler" http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/24.0 Chrome/117.0.0.0 Mobile Safari/537.36",Dizi blumler
 https://www.hdfilmcehennemi2.biz/dizi-izle/
 #EXTINF:-1 tvg-name="Valking" http-user-agent="Version/4.0 Chrome/76.0.3809.132 Mobile Safari/537.36 Vinebre",Valking
-https://dizipalorjinal31.com/diziler/the-walking-dead
-#EXTINF:-1 tvg-name="Bu" http-user-agent="Version/4.0 Chrome/76.0.3809.132 Mobile Safari/537.36 Vinebre",Bu
-https://dizipalorjinal31.com/
+https://dizibal.org/series/the-walking-dead
