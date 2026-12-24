@@ -334,13 +334,13 @@ https://d18dyiwu97wm6q.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da
 #EXTINF:-1 tvg-name="M TURK TV" http-user-agent="Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36",M TURK TV
 http://45.88.139.156/yt1/naturtime.m3u8
 #EXTINF:-1 tvg-name="LOCA-1" http-user-agent="Player (Linux; Android 16)",LOCA-1
-https://v2.catcast.tv/content/50960/seg-27708705-v1-a1/index.m3u8
+https://v2.catcast.tv/content/48591/seg-28305728-v1-a1/index.m3u8
 #EXTINF:-1 tvg-name="LOCA-2" http-user-agent="kanal.f/9.8 (Linux;Android 16) AndroidXMedia3/1.1.1",LOCA-2
 http://exchange.cdnrdn.com:9090/TR-N/SINEMA_AILE_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-name="LOCA-3" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",LOCA-3
 http://exchange.cdnrdn.com:9090/TR-N/SINEMA_1002_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-name="LOCA-S" http-user-agent="Player (Linux; Android 17)",LOCA-S
-https://v2.catcast.tv/content/50953/seg-27708705-v1-a1/index.m3u8
+https://v2.catcast.tv/content/50727/seg-28305799-v1-a1/index.m3u8
 #EXTINF:-1 tvg-name="TABİ SPOR" http-user-agent="Mozilla/5.0 (Linux; Android 9; SM-G935F Build/PI; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.54 Mobile Safari/537.36 Vinebre",TABİ SPOR
 http://kl9mr2vxw7nq5py1sh4tj3gb6.medya.trt.com.tr/master_1080p.m3u8
 #EXTINF:-1 tvg-name="TABİ SPOR 1" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0",TABİ SPOR 1
@@ -437,8 +437,8 @@ https://raw.githubusercontent.com/Zankyu1w0/xorak/refs/heads/main/Emu/androstrea
 https://vizon5.cinemax6.com:3656/stream/play.m3u8
 #EXTINF:-1 tvg-name="BBCE HD" http-user-agent="SSUserAgent",BBCE HD
 https://one.st23.lol/hls/bbc/index.m3u8
-#EXTINF:-1 tvg-name="Viasat Histry" http-user-agent="SSUserAgent",Viasat Histry
-https://cors.proxy.prometko.si/http://65.108.239.207:80/viasathistory/index.m3u8
+#EXTINF:-1 tvg-name="Viasat Histry" http-user-agent="VLC/3.0.16 LibVLC/3.0.16",Viasat Histry
+http://cdn.alenkara.workers.dev/ID=1515686371.m3u8
 #EXTINF:-1 tvg-name="DOCUMAX" http-user-agent="Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/24.0 Chrome/117.0.0.0 Mobile Safari/537.36",DOCUMAX
 https://amg00090-blueantmedia-naturetime-samsungfr-yakbf.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungfr/playlist.m3u8?checkedby:MyWay
 #EXTINF:-1 tvg-name="SİNE A1" http-user-agent="Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586",SİNE A1

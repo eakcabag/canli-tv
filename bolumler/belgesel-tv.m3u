@@ -2,6 +2,10 @@
 # base-2.apk / e-droid config'ten uretildi
 # Kaynak: config.e-droid.net
 
+#EXTINF:-1 tvg-id="discovery-wld" tvg-name="Discovery wld" tvg-lang="tr" group-title="BELGESEL TV",Discovery wld
+#EXTVLCOPT:http-user-agent=Go-http-client/1.1
+http://olxi0fko.ukminlt.fun/iptv/hv7ny9rsqchyzk/6861/index.m3u8
+
 #EXTINF:-1 tvg-id="discovery-s" tvg-name="Discovery S" tvg-lang="tr" group-title="BELGESEL TV",Discovery S
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 16; SM-S928B Build/BP4A.251205.006)
 https://raw.githubusercontent.com/sunarproje/yt/main/streams/hayvan.m3u8

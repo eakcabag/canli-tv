@@ -12,7 +12,7 @@ https://saran-live.ercdn.net/fx/index.m3u8?st=uo_tiDvIzeRrTIyZ402B9g&e=173827843
 
 #EXTINF:-1 tvg-id="loca-1" tvg-name="LOCA-1" tvg-lang="tr" group-title="SİNEMA TV",LOCA-1
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 16)
-https://v2.catcast.tv/content/50960/seg-27708705-v1-a1/index.m3u8
+https://v2.catcast.tv/content/48591/seg-28305728-v1-a1/index.m3u8
 
 #EXTINF:-1 tvg-id="loca-2" tvg-name="LOCA-2" tvg-lang="tr" group-title="SİNEMA TV",LOCA-2
 #EXTVLCOPT:http-user-agent=kanal.f/9.8 (Linux;Android 16) AndroidXMedia3/1.1.1
@@ -24,7 +24,7 @@ http://exchange.cdnrdn.com:9090/TR-N/SINEMA_1002_HD-tr/tracks-v1a1/mono.m3u8?tok
 
 #EXTINF:-1 tvg-id="loca-s" tvg-name="LOCA-S" tvg-lang="tr" group-title="SİNEMA TV",LOCA-S
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 17)
-https://v2.catcast.tv/content/50953/seg-27708705-v1-a1/index.m3u8
+https://v2.catcast.tv/content/50727/seg-28305799-v1-a1/index.m3u8
 
 #EXTINF:-1 tvg-id="si-ne-pf" tvg-name="SİNE PF" tvg-lang="tr" group-title="SİNEMA TV",SİNE PF
 #EXTVLCOPT:http-user-agent=googleusercontent
