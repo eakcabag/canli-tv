@@ -80,9 +80,6 @@ https://andro.evrenesoglu101.click/checklist/androstreamlivesm1.m3u8
 #EXTINF:-1 tvg-id="SmartSpor2.tr" tvg-name="Smart Spor 2" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/smartspor.png" group-title="🇹🇷 SPOR KANALLARI",Smart Spor 2 HD
 https://andro.evrenesoglu101.click/checklist/androstreamlivesm2.m3u8
 
-#EXTINF:-1 tvg-id="SportFishingTV.tr" tvg-name="Sport Fishing TV" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sportfishingtv.png" group-title="🇹🇷 SPOR KANALLARI",Sport Fishing TV HD
-https://streams.sofast.tv/ptnr-yupptv/title-SPORT-FISHING-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
-
 #EXTINF:-1 tvg-id="SportsTV.tr" tvg-name="Sports TV" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sportstv.png" group-title="🇹🇷 SPOR KANALLARI",Sports TV HD
 https://andro.evrenesoglu101.click/checklist/androstreamlivesptstv.m3u8
 
@@ -271,9 +268,6 @@ https://saran-live.ercdn.net/fx/index.m3u8
 
 #EXTINF:-1 tvg-id="TRTNostalji.tr" tvg-name="TRT Nostalji" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtnostalji.png" group-title="🇹🇷 SİNEMA KANALLARI",TRT Nostalji HD
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
-
-#EXTINF:-1 tvg-id="DMAX.tr" tvg-name="DMAX" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/dmax.png" group-title="🇹🇷 BELGESEL & ÇOCUK",DMAX HD
-https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7
 
 #EXTINF:-1 tvg-id="MinikaGo.tr" tvg-name="Minika GO" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/minikago.png" group-title="🇹🇷 BELGESEL & ÇOCUK",Minika GO HD
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
