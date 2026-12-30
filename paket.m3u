@@ -106,14 +106,17 @@ https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8
 #EXTINF:-1 tvg-id="Genel_Kanal7" tvg-name="Kanal 7" tvg-logo="https://pbs.twimg.com/profile_images/1237020778450817025/A5oEtr15_400x400.png" group-title="🇹🇷 ULUSAL KANALLAR",Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 
+#EXTINF:-1 tvg-id="ATV.tr@SD" tvg-name="ATV (Turkiye) (1080p)" tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="🇹🇷 ULUSAL KANALLAR",ATV (Turkiye) (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+
 #EXTINF:-1 tvg-id="ATVAlanya.tr@SD" tvg-name="ATV Alanya (1080p)" tvg-logo="https://i.imgur.com/bUwarR0.png" group-title="🇹🇷 ULUSAL KANALLAR",ATV Alanya (1080p)
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KanalD.tr@SD" tvg-name="Kanal D (Turkiye) (1080p)" tvg-logo="https://i.imgur.com/9o1atM6.png" group-title="🇹🇷 ULUSAL KANALLAR",Kanal D (Turkiye) (1080p)
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 
-#EXTINF:-1 tvg-id="ShowTV.tr@SD" tvg-name="Show TV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/1l7SCCu.png" group-title="🇹🇷 ULUSAL KANALLAR",Show TV (1080p) [Geo-blocked]
-https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
+#EXTINF:-1 tvg-id="NOW.tr@SD" tvg-name="NOW (720p)" tvg-logo="https://i.imgur.com/5EYjWK7.png" group-title="🇹🇷 ULUSAL KANALLAR",NOW (720p)
+https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
 
 #EXTINF:-1 tvg-id="TV8.tr@SD" tvg-name="TV8 (Turkiye) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png" group-title="🇹🇷 ULUSAL KANALLAR",TV8 (Turkiye) (1080p)
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
@@ -198,9 +201,6 @@ https://andro.evrenesoglu101.click/checklist/androstreamlivesm1.m3u8
 
 #EXTINF:-1 tvg-id="SmartSpor2.tr" tvg-name="Smart Spor 2 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/smartspor.png" group-title="⚽ SPOR KANALLARI",Smart Spor 2 HD
 https://andro.evrenesoglu101.click/checklist/androstreamlivesm2.m3u8
-
-#EXTINF:-1 tvg-id="SportFishingTV.tr" tvg-name="Sport Fishing TV HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sportfishingtv.png" group-title="⚽ SPOR KANALLARI",Sport Fishing TV HD
-https://streams.sofast.tv/ptnr-yupptv/title-SPORT-FISHING-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
 
 #EXTINF:-1 tvg-id="SportsTV.tr" tvg-name="Sports TV HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sportstv.png" group-title="⚽ SPOR KANALLARI",Sports TV HD
 https://andro.evrenesoglu101.click/checklist/androstreamlivesptstv.m3u8
@@ -322,7 +322,7 @@ https://raw.githubusercontent.com/icebug13/turbo-guacamoled/refs/heads/main/stre
 
 #EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC-SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC-SAATİ VP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-https://ds.s4r1tss2e06500.help//beyins1/tracks-v1a1/mono.m3u8
+https://raw.githubusercontent.com/icebug13/turbo-guacamoled/main/streams3/bein-sports-1.m3u8
 
 #EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC SAATİ VP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Safari/605.1.15
@@ -338,7 +338,7 @@ https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8
 
 #EXTINF:-1 tvg-id="bei-nsport2" tvg-name="BEİNSPORT2" group-title="⚽ SPOR KANALLARI",BEİNSPORT2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36
-https://ds.s4r1tss2e06500.help//b2/tracks-v1a1/mono.m3u8
+https://raw.githubusercontent.com/icebug13/turbo-guacamoled/main/streams3/bein-sports-2.m3u8
 
 #EXTINF:-1 tvg-id="fox-sports-1" tvg-name="FOX-Sports-1" group-title="⚽ SPOR KANALLARI",FOX-Sports-1
 #EXTVLCOPT:http-user-agent=double_redirect
@@ -389,9 +389,6 @@ https://Pz2rT7nW1mR9sH4vL6xK3gJ5b.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TabiiSpor8.tr" tvg-name="tabii Spor 8 HD (UEFA Maçları)" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" group-title="⚽ SPOR KANALLARI",tabii Spor 8 HD (UEFA Maçları)
 https://vL9nQ2sH5tW1mR7xP4zK8gJ3k.medya.trt.com.tr/master.m3u8
 
-#EXTINF:-1 tvg-id="TJKTV.tr" tvg-name="TJK TV HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tjktv.png" tvg-backup="http://tjktv.ercdn.net/tjktv.m3u8" group-title="⚽ SPOR KANALLARI",TJK TV HD
-https://tjktv-live.tjk.org/tjktv.m3u8
-
 #EXTINF:-1 tvg-id="NBATV.tr" tvg-name="NBA TV HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/nbatv.png" group-title="⚽ SPOR KANALLARI",NBA TV HD
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 
@@ -407,20 +404,8 @@ https://raw.githubusercontent.com/icebug13/turbo-guacamoled/main/streams2/stream
 #EXTINF:-1 tvg-id="sports-tv-hd" tvg-name="Sports TV HD" group-title="⚽ SPOR KANALLARI",Sports TV HD
 https://raw.githubusercontent.com/icebug13/turbo-guacamoled/main/streams2/stream_androstreamlivesptstv.m3u8
 
-#EXTINF:-1 tvg-id="AlZahraTVTurkic.tr@SD" tvg-name="Al-Zahra TV Turkic (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/QEHKGnG.png" group-title="⚽ SPOR KANALLARI",Al-Zahra TV Turkic (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="AlZahraTVTurkish.tr@SD" tvg-name="Al Zahra TV Turkish (720p)" tvg-logo="https://i.imgur.com/QEHKGnG.png" group-title="⚽ SPOR KANALLARI",Al Zahra TV Turkish (720p)
 https://live.al-zahratv.com/live/playlist.m3u8
-
-#EXTINF:-1 tvg-id="beINSports1Turk.tr@SD" tvg-name="beIN Sports 1 Turk (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" group-title="⚽ SPOR KANALLARI",beIN Sports 1 Turk (1080p)
-http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports2Turk.tr@SD" tvg-name="beIN Sports 2 Turk (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/40/BeinSports2.svg/revision/latest?cb=20230910185720" group-title="⚽ SPOR KANALLARI",beIN Sports 2 Turk (1080p)
-http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports3Turk.tr@SD" tvg-name="beIN Sports 3 Turk (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/1000?cb=20251213114000" group-title="⚽ SPOR KANALLARI",beIN Sports 3 Turk (1080p)
-http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports4Turk.tr@SD" tvg-name="beIN Sports 4 Turk (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/96/Logo_bein_sports_4.png/revision/latest/scale-to-width-down/1000?cb=20251213115820" group-title="⚽ SPOR KANALLARI",beIN Sports 4 Turk (1080p)
-http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
 
 #EXTINF:-1 tvg-id="DiyarTV.tr@SD" tvg-name="Diyar TV (720p)" tvg-logo="https://i.imgur.com/qWkHjRA.png" group-title="⚽ SPOR KANALLARI",Diyar TV (720p)
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
@@ -433,9 +418,6 @@ https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 
 #EXTINF:-1 tvg-id="ThaqalaynTV.tr@SD" tvg-name="Thaqalayn TV (480p)" tvg-logo="https://i.imgur.com/u02FSgI.png" group-title="⚽ SPOR KANALLARI",Thaqalayn TV (480p)
 http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
-
-#EXTINF:-1 tvg-id="TivibuSpor.tr@SD" tvg-name="Tivibu Spor (1080p)" tvg-logo="https://i.imgur.com/qvrKQY3.png" group-title="⚽ SPOR KANALLARI",Tivibu Spor (1080p)
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
 
 #EXTINF:-1 tvg-id="trt-spor-2" tvg-name="TRT Spor 2 Ⓖ" tvg-logo="https://i.imgur.com/ysKteM8.png" group-title="⚽ SPOR KANALLARI",TRT Spor 2 Ⓖ
 https://tv-trtspor2.medya.trt.com.tr/master.m3u8
@@ -519,14 +501,8 @@ http://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="Haber_TRT" tvg-name="TRT Haber" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/w750/h750/q100/8971102.png" group-title="📰 HABER KANALLARI",TRT Haber
 https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
 
-#EXTINF:-1 tvg-id="Haber_HaberTurk" tvg-name="Haber Türk" tvg-logo="https://blutv-images.mncdn.com/q/t/i/bluv2/100/750x750/5dc2bf0c866ac331e0feb216" group-title="📰 HABER KANALLARI",Haber Türk
-https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv_1080p.m3u8
-
 #EXTINF:-1 tvg-id="Haber_HaberGlobal" tvg-name="Haber Global" tvg-logo="https://blutv-images.mncdn.com/q/t/i/bluv2/100/750x750/603dfe0f866ac31798b3f4fa" group-title="📰 HABER KANALLARI",Haber Global
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
-
-#EXTINF:-1 tvg-id="Haber_TGRT" tvg-name="TGRT Haber" tvg-logo="https://blutv-images.mncdn.com/q/t/i/bluv2/100/750x750/5c63c466866ac30cbc2ad84f" group-title="📰 HABER KANALLARI",TGRT Haber
-https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber_720p.m3u8
 
 #EXTINF:-1 tvg-id="Haber_HalkTV" tvg-name="Halk TV" tvg-logo="https://blutv-images.mncdn.com/q/t/i/bluv2/100/750x750/5dc2bfbd866ac31da06187c5" group-title="📰 HABER KANALLARI",Halk TV
 https://halktv-live.daioncdn.net/halktv/halktv_720p.m3u8
@@ -566,11 +542,11 @@ https://v2.catcast.tv/content/48591/seg-28305728-v1-a1/index.m3u8
 
 #EXTINF:-1 tvg-id="loca-2" tvg-name="LOCA-2" group-title="🎬 SİNEMA & DİZİ",LOCA-2
 #EXTVLCOPT:http-user-agent=kanal.f/9.8 (Linux;Android 16) AndroidXMedia3/1.1.1
-http://exchange.cdnrdn.com:9090/TR-N/SINEMA_AILE_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+http://sharelink.anonimltc.workers.dev/g/g1tqab.m3u8
 
 #EXTINF:-1 tvg-id="loca-3" tvg-name="LOCA-3" group-title="🎬 SİNEMA & DİZİ",LOCA-3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
-http://exchange.cdnrdn.com:9090/TR-N/SINEMA_1002_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+http://sharelink.anonimltc.workers.dev/g/wl6c5y.m3u8
 
 #EXTINF:-1 tvg-id="loca-s" tvg-name="LOCA-S" group-title="🎬 SİNEMA & DİZİ",LOCA-S
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 17)
@@ -582,19 +558,19 @@ https://yayin.venomlink.com/live/mystream/index.m3u8
 
 #EXTINF:-1 tvg-id="si-ne-a1" tvg-name="SİNE A1" group-title="🎬 SİNEMA & DİZİ",SİNE A1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586
-http://exchange.cdnrdn.com:9090/TR-N/SINEMA_TV_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+http://sharelink.anonimltc.workers.dev/g/e4n55f.m3u8
 
 #EXTINF:-1 tvg-id="si-ne-a2" tvg-name="SİNE A2" group-title="🎬 SİNEMA & DİZİ",SİNE A2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows Phone 10.0; Android 4.2.1; Xbox; Xbox One) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2486.0 Mobile Safari/537.36 Edge/13.10586
-https://catcast.ismailturret.workers.dev/playercinema-marvel.m3u8
+http://45.88.139.156:80/d/live/out.m3u8
 
 #EXTINF:-1 tvg-id="loca-24s" tvg-name="LOCA-24s" group-title="🎬 SİNEMA & DİZİ",LOCA-24s
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 17; SM-S928B Build/CP2A.260605.016)
-http://exchange.cdnrdn.com:9090/TR-N/SINEMA_TV_2_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+http://sharelink.anonimltc.workers.dev/g/2x05wq.m3u8
 
 #EXTINF:-1 tvg-id="si-ne-pr" tvg-name="SİNE PR" group-title="🎬 SİNEMA & DİZİ",SİNE PR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
-http://exchange.cdnrdn.com:9090/TR-N/SINEMA_1001_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+http://sharelink.anonimltc.workers.dev/g/xliva2.m3u8
 
 #EXTINF:-1 tvg-id="si-ne-tb" tvg-name="SİNE TB" group-title="🎬 SİNEMA & DİZİ",SİNE TB
 #EXTVLCOPT:http-user-agent=raccoon.com/9.8 (Linux;Android 14) AndroidXMedia3/1.1.1
@@ -605,9 +581,6 @@ https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
 
 #EXTINF:-1 tvg-id="CizgiFilm_ZarokTV" tvg-name="Zarok TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ee/1_ZarokTVLogonet5.png" group-title="🎬 SİNEMA & DİZİ",Zarok TV
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
-
-#EXTINF:-1 tvg-id="DMAX.tr" tvg-name="DMAX HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/dmax.png" group-title="🦁 BELGESEL & DOĞA",DMAX HD
-https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7
 
 #EXTINF:-1 tvg-id="TLC.tr" tvg-name="TLC HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tlc.png" group-title="🦁 BELGESEL & DOĞA",TLC HD
 https://dogus-blackout.daioncdn.net/tlctv_geoblock.smil/playlist.m3u8
@@ -628,10 +601,6 @@ http://olxi0fko.ukminlt.fun/iptv/hv7ny9rsqchyzk/6861/index.m3u8
 #EXTINF:-1 tvg-id="discovery-s" tvg-name="Discovery S" group-title="🦁 BELGESEL & DOĞA",Discovery S
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 16; SM-S928B Build/BP4A.251205.006)
 https://raw.githubusercontent.com/sunarproje/yt/main/streams/hayvan.m3u8
-
-#EXTINF:-1 tvg-id="tlc-hd" tvg-name="TLC HD" group-title="🦁 BELGESEL & DOĞA",TLC HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36
-https://dogus.daioncdn.net/tlc/tlc.m3u8?app=tlc_web
 
 #EXTINF:-1 tvg-id="tr-belgsel" tvg-name="TR BELGSEL" group-title="🦁 BELGESEL & DOĞA",TR BELGSEL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; AndroidTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -657,6 +626,10 @@ https://vizon5.cinemax6.com:3656/stream/play.m3u8
 #EXTVLCOPT:http-user-agent=SSUserAgent
 https://one.st23.lol/hls/bbc/index.m3u8
 
+#EXTINF:-1 tvg-id="viasat-histry" tvg-name="Viasat Histry" group-title="🦁 BELGESEL & DOĞA",Viasat Histry
+#EXTVLCOPT:http-user-agent=Player (Linux; Android 16)
+http://sharelink.anonimltc.workers.dev/g/c1ay4z.m3u8
+
 #EXTINF:-1 tvg-id="documax" tvg-name="DOCUMAX" group-title="🦁 BELGESEL & DOĞA",DOCUMAX
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/24.0 Chrome/117.0.0.0 Mobile Safari/537.36
 https://amg00090-blueantmedia-naturetime-samsungfr-yakbf.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungfr/playlist.m3u8?checkedby:MyWay
@@ -667,7 +640,7 @@ https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/belgesel-tv/playlist.m3
 
 #EXTINF:-1 tvg-id="discovery-wld" tvg-name="Discovery wld" group-title="🦁 BELGESEL & DOĞA",Discovery wld
 #EXTVLCOPT:http-user-agent=Go-http-client/1.1
-http://exchange.cdnrdn.com:9090/TR-N/DISCOVERY_CHANNEL_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+https://213231.xyz/images/ch_0t6tqor4w/stream.m3u8
 
 #EXTINF:-1 tvg-id="viasat-ex" tvg-name="Viasat Ex" group-title="🦁 BELGESEL & DOĞA",Viasat Ex
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
@@ -685,15 +658,8 @@ https://one.st23.lol/hls/natgeo/index.m3u8?expires=1796191200&sig=YN19IRYXK68sOh
 #EXTVLCOPT:http-user-agent=Player (Linux; Android 17)
 http://45.88.139.156/yt1/naturtime2.m3u8
 
-#EXTINF:-1 tvg-id="viasat-histry" tvg-name="Viasat Histry" group-title="🦁 BELGESEL & DOĞA",Viasat Histry
-#EXTVLCOPT:http-user-agent=VLC/3.0.16 LibVLC/3.0.16
-http://cdn.alenkara.workers.dev/ID=1515686371.m3u8
-
 #EXTINF:-1 tvg-id="Belgesel_TRT" tvg-name="TRT Belgesel" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/w750/h750/q100/8114410.png" group-title="🦁 BELGESEL & DOĞA",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master_720.m3u8
-
-#EXTINF:-1 tvg-id="DMAX.tr@SD" tvg-name="DMAX (Turkiye) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="🦁 BELGESEL & DOĞA",DMAX (Turkiye) (1080p)
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
 
 #EXTINF:-1 tvg-id="MinikaGo.tr" tvg-name="Minika GO HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/minikago.png" group-title="👶 ÇOCUK KANALLARI",Minika GO HD
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
@@ -855,9 +821,6 @@ https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="360.tr@SD" tvg-name="360 (1080p)" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="📺 DİĞER KANALLAR",360 (1080p)
 https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
 
-#EXTINF:-1 tvg-id="ANews.tr@SD" tvg-name="A News (1080p)" tvg-logo="https://i.imgur.com/6tWCzTp.png" group-title="📺 DİĞER KANALLAR",A News (1080p)
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
-
 #EXTINF:-1 tvg-id="APara.tr@SD" tvg-name="A Para (1080p)" tvg-logo="https://i.imgur.com/GjHnq0c.png" group-title="📺 DİĞER KANALLAR",A Para (1080p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 
@@ -900,6 +863,9 @@ https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CayTV.tr@SD" tvg-name="Cay TV (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/ndupxwu.png" group-title="📺 DİĞER KANALLAR",Cay TV (720p) [Geo-blocked]
 https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Cine5TV.tr@SD" tvg-name="Cine 5 TV (1080p)" tvg-logo="https://www.cine5tv.com/wp-content/uploads/2025/10/cinelogo.png" group-title="📺 DİĞER KANALLAR",Cine 5 TV (1080p)
+https://host.onlineradyotv.net:8081/cine5tv/index.m3u8
 
 #EXTINF:-1 tvg-id="DenizPostasiTV.tr@SD" tvg-name="Deniz Postasi TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Mm8hdfx.png" group-title="📺 DİĞER KANALLAR",Deniz Postasi TV (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
@@ -979,8 +945,8 @@ https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="KonyaOlayTV.tr@SD" tvg-name="Konya Olay TV (720p)" tvg-logo="https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg" group-title="📺 DİĞER KANALLAR",Konya Olay TV (720p)
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="KRT.tr@SD" tvg-name="KRT (1080p)" tvg-logo="https://i.imgur.com/9ZKqdQJ.png" group-title="📺 DİĞER KANALLAR",KRT (1080p)
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
+#EXTINF:-1 tvg-id="KozaTV.tr@SD" tvg-name="Koza TV SD" tvg-logo="https://i.imgur.com/jeFTUGp.png" group-title="📺 DİĞER KANALLAR",Koza TV SD
+https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8
 
 #EXTINF:-1 tvg-id="LineTV.tr@SD" tvg-name="Line TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/6GNp7f8.png" group-title="📺 DİĞER KANALLAR",Line TV (720p) [Not 24/7]
 https://edge.taksimbilisim.com/linetv/bant1/playlist.m3u8
@@ -1024,14 +990,14 @@ https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
 #EXTINF:-1 tvg-id="PersianaTurkiye.fr@SD" tvg-name="Persiana Turkiye" group-title="📺 DİĞER KANALLAR",Persiana Turkiye
 https://turkhls.persiana.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="RadyoGunes.tr@SD" tvg-name="Radyo Gunes (360p)" tvg-logo="https://www.radyogunes.com/radiodns/logos/gunes-fm-600x600.png" group-title="📺 DİĞER KANALLAR",Radyo Gunes (360p)
+https://hls.radyogunes.com/live-video/visual.m3u8
+
 #EXTINF:-1 tvg-id="Sat7Turk.cy@SD" tvg-name="Sat 7 Turk (1080p)" tvg-logo="https://i.imgur.com/cKQIK4i.png" group-title="📺 DİĞER KANALLAR",Sat 7 Turk (1080p)
 https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ShowTurk.tr@SD" tvg-name="Show Turk (1080p)" tvg-logo="https://i.imgur.com/fdZpGDj.png" group-title="📺 DİĞER KANALLAR",Show Turk (1080p)
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
-
-#EXTINF:-1 tvg-id="SozcuTV.tr@SD" tvg-name="Sozcu TV (1080p)" tvg-logo="https://i.imgur.com/BxpdvsG.png" group-title="📺 DİĞER KANALLAR",Sozcu TV (1080p)
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
 
 #EXTINF:-1 tvg-id="SpacetoonTurkey.tr@SD" tvg-name="Spacetoon Turkey (720p) [Not 24/7]" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png" group-title="📺 DİĞER KANALLAR",Spacetoon Turkey (720p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://spacetoon.com.tr/
